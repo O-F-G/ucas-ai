@@ -1,0 +1,92 @@
+{
+  "id": "eng-mid-05",
+  "subject": "english",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.8,
+    "quotationUse": 10
+  },
+  "avg": 7.36,
+  "chars": {
+    "1": 744,
+    "2": 743,
+    "3": 225
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Love in a Fallen City"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.17
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 225 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Q3 is too short (under 350 characters) and underdeveloped",
+      "verdict": "covered"
+    },
+    {
+      "point": "Translation comparison of four-character phrases is a good concrete observation: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Woolf/Chang comparison is promising; the student could take a position rather than leave it open",
+      "verdict": "covered"
+    },
+    {
+      "point": "Xi Xi translation: say what word choice problem was hard and why",
+      "verdict": "unmapped"
+    }
+  ]
+}

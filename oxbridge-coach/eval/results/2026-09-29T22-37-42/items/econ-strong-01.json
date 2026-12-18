@@ -1,0 +1,95 @@
+{
+  "id": "econ-strong-01",
+  "subject": "economics",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.7,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 1.5,
+    "quotationUse": 10
+  },
+  "avg": 7.04,
+  "chars": {
+    "1": 796,
+    "2": 829,
+    "3": 413
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Lewis turning point"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "Arthur Lewis's model of a dual economy, in which surplus rural labour keeps urban wages low until the countryside runs dry, seemed to describe my grandparents' village in Sichuan exactly: almost every young person left for factories in Guangdong."
+    ],
+    "criticalDensity": 0.78,
+    "reflectionDensity": 0.49
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "Arthur Lewis's model of a dual economy, in which surplus rural labour keeps urban …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the challenge to Cai Fang's Lewis turning point claim with an alternative explanation",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the data project and its honest identification limits",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the qualified view of Pritchett",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag anything major",
+      "verdict": "covered"
+    }
+  ]
+}

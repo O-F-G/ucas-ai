@@ -1,0 +1,88 @@
+{
+  "id": "eng-sci-mid-04",
+  "subject": "engineering",
+  "tier": "mid",
+  "goldFlaws": [
+    "storytelling",
+    "generic"
+  ],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "storytelling",
+    "generic"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5,
+    "quotationUse": 10
+  },
+  "avg": 7.4,
+  "chars": {
+    "1": 619,
+    "2": 631,
+    "3": 350
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.25
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Childhood Lego/radio opening is generic and unreflected",
+      "verdict": "missed"
+    },
+    {
+      "point": "Robotic arm and inverse kinematics are real engagement: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Care home observation linked to design idea: praise",
+      "verdict": "missed"
+    },
+    {
+      "point": "VEX drive-train role: what design choice and why?",
+      "verdict": "unmapped"
+    }
+  ]
+}

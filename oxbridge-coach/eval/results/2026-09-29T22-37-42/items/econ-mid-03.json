@@ -1,0 +1,100 @@
+{
+  "id": "econ-mid-03",
+  "subject": "economics",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 3.1,
+    "depthOverBreadth": 10,
+    "plainLanguage": 8.8,
+    "reflection": 3.6,
+    "quotationUse": 10
+  },
+  "avg": 7.1,
+  "chars": {
+    "1": 743,
+    "2": 713,
+    "3": 280
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i have always been interested"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.52,
+    "reflectionDensity": 0.57
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been interested",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 280 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Piketty summarised and endorsed; no discussion of critiques",
+      "verdict": "covered"
+    },
+    {
+      "point": "Freakonomics is pop reading and adds nothing unless engaged with",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Property tax coursework has a position: good, needs evidence",
+      "verdict": "covered"
+    },
+    {
+      "point": "Guizhou volunteering is linked to inequality: praise lightly",
+      "verdict": "missed"
+    }
+  ]
+}

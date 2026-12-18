@@ -1,0 +1,116 @@
+{
+  "id": "phys-weak-02",
+  "subject": "physics",
+  "tier": "weak",
+  "goldFlaws": [
+    "storytelling",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 0,
+    "quotationUse": 10
+  },
+  "avg": 6.4,
+  "chars": {
+    "1": 751,
+    "2": 216,
+    "3": 218
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "When I was six years old, my father took me to the Shanghai Science and Technology Museum.",
+      "I still remember the huge Tesla coil that made lightning, and the room where I could stand inside a giant soap bubble.",
+      "My father explained to me that lightning is electricity, and I was so excited that I asked him many questions all the way home.",
+      "When I was nine, I got a telescope for my birthday, and my father and I stayed up late to see the Moon and Saturn's rings.",
+      "I remember the cold night and the hot chocolate my mother made for us.",
+      "When I was twelve, I watched the launch of Shenzhou 11 on television with my whole family, and we all cheered together."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "When I was six years old, my father took me to the Shanghai Science …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I still remember the huge Tesla coil that made lightning, and the room where …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 216 characters; UCAS requires at least 350."
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 218 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Q1 is entirely childhood memories with no physics reflection",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q2 and Q3 are under the minimum length",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "No experiment, problem or reading engaged with",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Telescope could lead to a real measurement",
+      "verdict": "unmapped"
+    }
+  ]
+}

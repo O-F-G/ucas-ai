@@ -1,0 +1,141 @@
+{
+  "id": "hist-mid-06",
+  "subject": "history",
+  "tier": "mid",
+  "goldFlaws": [
+    "no_critical_engagement",
+    "storytelling",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.8,
+    "quotationUse": 10
+  },
+  "avg": 7.24,
+  "chars": {
+    "1": 789,
+    "2": 696,
+    "3": 321
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "I travelled to Kyoto and Tokyo and visited the Edo-Tokyo Museum, where I saw models of Edo city."
+    ],
+    "criticalDensity": 0.17,
+    "reflectionDensity": 1.66
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 321 characters; UCAS requires at least 350."
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I travelled to Kyoto and Tokyo and visited the Edo-Tokyo Museum, where I saw …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "草稿可用，有一些亮点，但部分内容仍在描述而非论证。下面列出的是导师可能会质疑的地方。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "行文大体朴实直接。"
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "这一题只有 321 个字符，UCAS 要求至少 350 个。"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I travelled to Kyoto and Tokyo and visited the Edo-Tokyo Museum, where I saw …",
+            "comment": "这是一个没有反思的故事。简短的起因可以写，但要说明你的理解因此发生了什么变化。",
+            "prompt": "现在回看这段经历，你有了哪些当时没有的想法？"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Jansen is summarised rather than evaluated; what does the student doubt or accept, and why?",
+      "verdict": "covered"
+    },
+    {
+      "point": "The Meiji/Qing comparison essay has an argument: develop the evidence",
+      "verdict": "covered"
+    },
+    {
+      "point": "Japanese language skill is valuable; say what it lets the student read or question",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Kyoto/Tokyo trip is described, not reflected on",
+      "verdict": "covered"
+    },
+    {
+      "point": "'Improved my logical thinking' is an unsupported skills claim",
+      "verdict": "unmapped"
+    }
+  ]
+}

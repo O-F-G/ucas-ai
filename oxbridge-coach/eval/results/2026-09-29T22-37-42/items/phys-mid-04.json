@@ -1,0 +1,90 @@
+{
+  "id": "phys-mid-04",
+  "subject": "physics",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.1,
+    "quotationUse": 10
+  },
+  "avg": 7.42,
+  "chars": {
+    "1": 672,
+    "2": 585,
+    "3": 287
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.29
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 287 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Entropy-as-knowledge question is a genuinely good philosophical physics question: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Boyle's law experiment is routine; the particle simulation could be developed (did it show entropy increasing? how measured?)",
+      "verdict": "missed"
+    },
+    {
+      "point": "Q3 is under the minimum and contains an editing slip ('Order and Chaos... actually')",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Atkins and the lecture: what did the student take from them?",
+      "verdict": "unmapped"
+    }
+  ]
+}

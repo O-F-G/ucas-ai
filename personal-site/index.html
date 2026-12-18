@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0c">
+<title>Oliver Green</title>
+<meta name="description" content="Oliver Green: historian and builder, working between London and Oxford.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%230b0b0c'/%3E%3Cpath d='M4 11l3-3 2 2 3-4' stroke='%234cc38a' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<script>
+/* =====================================================================
+   EDIT YOUR TEXT HERE
+   Everything you might want to change lives in this one block.
+   You do not need to touch anything below it.
+   ===================================================================== */
+var SITE = {
+
+  // --- TICKER ITEMS (scroll across the top, in this order) -----------
+  ticker: [
+    "NOW: BUILDING AN AI OXBRIDGE ADMISSIONS SERVICE",
+    "VULCAN EDUCATION",
+    "THESIS: [TOPIC]",
+    "LOCATION: OXFORD / LONDON",
+    "READING: [BOOK]"
+  ],
+
+  // --- REFERENCE LINE (small line above your name) -------------------
+  fileRef: "REF. OG-01 · STATUS: ACTIVE",
+
+  // --- NAME AND DESCRIPTION ------------------------------------------
+  name: "Oliver Green",
+  description: "Historian. I build things and work between London and Oxford.",
+
+  // --- ENTRIES -------------------------------------------------------
+  sectionTitle: "Positions",
+  // link:   optional URL (leave "" for none)
+  // status: optional small label on the right, e.g. "LIVE", "IN PROGRESS", "PUBLISHED"
+  entries: [
+    { title:  "Vulcan Education",
+      text:   "[one line]",
+      link:   "",
+      status: "LIVE" },
+    { title:  "AI Oxbridge admissions service",
+      text:   "[one line]",
+      link:   "",
+      status: "IN PROGRESS" },
+    { title:  "Writing: Mekong Review",
+      text:   "[link]",
+      link:   "",
+      status: "PUBLISHED" },
+    { title:  "Research",
+      text:   "[one line on the thesis]",
+      link:   "",
+      status: "" }
+  ],
+
+  // --- CONTACT / FOOTER ----------------------------------------------
+  email:       "[EMAIL]",
+  linkedin:    "https://www.linkedin.com/in/oliver-green-268724344/",
+  lastUpdated: "[MONTH YEAR]",
+  artCredit:   "Background: Pieter Bruegel the Elder, The Harvesters, 1565"
+};
+/* ===================== END OF EDITABLE TEXT ========================= */
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" href="bg.jpg">
+
+<style>
+  :root {
+    --bg: #0b0b0c;
+    --ink: #ededeb;
+    --grey: #8d8d8a;
+    --faint: #5c5c5a;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(255, 255, 255, 0.22);
+    --up: #4cc38a;
+    --down: #e5625c;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --ticker-h: 36px;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    position: relative;
+    isolation: isolate;
+  }
+
+  /* ---------------- Hero: the painting ---------------- */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: flex-end;
+    padding: calc(var(--ticker-h) + 48px) 0 13vh;
+    isolation: isolate;
+  }
+  .hero-art {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("bg.jpg") center 30% / cover no-repeat;
+  }
+  .hero-art::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(11, 11, 12, 0.72) 0%, rgba(11, 11, 12, 0.35) 42%, rgba(11, 11, 12, 0.05) 75%),
+      linear-gradient(180deg, rgba(11, 11, 12, 0.45) 0%, transparent 18%, transparent 48%, rgba(11, 11, 12, 0.8) 84%, var(--bg) 100%);
+  }
+  .hero-content { width: 100%; max-width: 600px; }
+  .hero h1, .hero .lede { text-shadow: 0 2px 30px rgba(0, 0, 0, 0.55); }
+  .hero .lede { color: #d4d4cf; }
+  .hero .ref { color: #c2c2bc; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.7); border-bottom-color: rgba(255, 255, 255, 0.35); }
+
+  a { color: inherit; text-decoration: none; }
+  ::selection { background: rgba(76, 195, 138, 0.3); }
+
+  /* ---------------- Ticker ---------------- */
+  .ticker {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: var(--ticker-h);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: rgba(11, 11, 12, 0.6);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    backdrop-filter: blur(14px) saturate(140%);
+    border-bottom: 1px solid var(--line);
+  }
+  .ticker-track {
+    display: flex;
+    width: max-content;
+    white-space: nowrap;
+    animation: tick 60s linear infinite;
+    will-change: transform;
+    -webkit-mask-image: none;
+  }
+  .ticker::before, .ticker::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 48px;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .ticker::before { left: 0;  background: linear-gradient(90deg, var(--bg), transparent); }
+  .ticker::after  { right: 0; background: linear-gradient(270deg, var(--bg), transparent); }
+  .ticker:hover .ticker-track { animation-play-state: paused; }
+  .ticker-group { display: flex; align-items: center; }
+  .ticker-item {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    padding: 0 18px 0 8px;
+  }
+  .ticker-sep { font-size: 8px; line-height: 1; padding-left: 10px; }
+  .ticker-sep.up   { color: var(--up); }
+  .ticker-sep.down { color: var(--down); }
+
+  @keyframes tick {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* ---------------- Column ---------------- */
+  .wrap {
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+  .col { max-width: 680px; }
+  main { flex: 1; padding-top: 24px; padding-bottom: 112px; }
+
+  .ref {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line-strong);
+    position: relative;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+    color: var(--grey);
+    text-transform: uppercase;
+  }
+  .ref::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -4px;
+    border-bottom: 1px solid var(--line);
+  }
+  .clock-wrap { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--up);
+    box-shadow: 0 0 0 3px rgba(76, 195, 138, 0.16);
+  }
+  .clock { font-variant-numeric: tabular-nums; color: var(--ink); }
+
+  h1 {
+    margin: 40px 0 0;
+    font-weight: 600;
+    font-size: clamp(50px, 8.5vw, 92px);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+  }
+  .lede {
+    margin: 20px 0 0;
+    max-width: 30em;
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--grey);
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------------- Entries ---------------- */
+  .section-label {
+    margin: 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line-strong);
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-weight: 400;
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--grey);
+  }
+  .entries { list-style: none; margin: 0; padding: 0; }
+  .entry { border-bottom: 1px solid var(--line); }
+  .entry-inner {
+    display: grid;
+    grid-template-columns: 44px 1fr auto;
+    align-items: baseline;
+    gap: 2px 16px;
+    padding: 22px 0;
+    transition: padding 0.3s ease-out;
+  }
+  a.entry-inner:hover { padding-left: 6px; }
+  a.entry-inner:hover .entry-title::after { opacity: 1; transform: translate(2px, -2px); }
+  .entry-no {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--faint);
+    font-variant-numeric: tabular-nums;
+  }
+  .entry-title {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -0.015em;
+  }
+  a .entry-title::after {
+    content: "↗";
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 14px;
+    color: var(--grey);
+    opacity: 0.5;
+    transition: all 0.3s ease-out;
+  }
+  .entry-text {
+    grid-column: 2 / 4;
+    margin: 0;
+    font-size: 15px;
+    color: var(--grey);
+  }
+  .entry-status {
+    grid-column: 3;
+    grid-row: 1;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    color: var(--grey);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+  }
+  .entry-status::before {
+    content: "";
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--faint);
+  }
+  .entry-status.live::before { background: var(--up); }
+
+  /* ---------------- Footer ---------------- */
+  footer {
+    border-top: 1px solid var(--line);
+    background: rgba(11, 11, 12, 0.7);
+  }
+  .footer-inner { padding-top: 40px; padding-bottom: 48px; }
+  .contact {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 10px 16px;
+    font-size: 15px;
+  }
+  .contact dt {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--grey);
+    padding-top: 2px;
+  }
+  .contact dd { margin: 0; word-break: break-word; }
+  .contact a { border-bottom: 1px solid var(--line-strong); transition: border-color 0.3s ease-out; }
+  .contact a:hover { border-color: var(--ink); }
+  .fine {
+    margin: 40px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 24px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--faint);
+  }
+  .fine span:first-child { text-transform: uppercase; }
+
+  /* ---------------- Narrow screens ---------------- */
+  @media (max-width: 800px) {
+    .wrap { padding-left: 24px; padding-right: 24px; }
+  }
+  @media (max-width: 600px) {
+    main { padding-bottom: 80px; }
+    .hero { min-height: 88vh; min-height: 88svh; padding-bottom: 9vh; }
+    .hero-art { background-position: 62% center; }
+    .hero-art::after {
+      background: linear-gradient(180deg, rgba(11, 11, 12, 0.4) 0%, transparent 20%, rgba(11, 11, 12, 0.35) 45%, rgba(11, 11, 12, 0.85) 78%, var(--bg) 100%);
+    }
+    h1 { margin-top: 28px; }
+    .lede { font-size: 17px; }
+    .entry-inner { grid-template-columns: 32px 1fr; }
+    .entry-status { grid-column: 2; grid-row: auto; order: 1; margin-top: 8px; }
+    .entry-text { grid-column: 2; }
+    .contact { grid-template-columns: 90px 1fr; }
+  }
+
+  /* ---------------- Reduced motion ---------------- */
+  @media (prefers-reduced-motion: reduce) {
+    .ticker { overflow-x: auto; scrollbar-width: none; }
+    .ticker::-webkit-scrollbar { display: none; }
+    .ticker-track { animation: none; }
+    .ticker-group + .ticker-group { display: none; }
+    .entry-inner, a .entry-title::after, .contact a { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-label="Ticker">
+  <div class="ticker-track" id="ticker-track"></div>
+</div>
+
+<header class="hero">
+  <div class="hero-art" role="img" aria-label="Pieter Bruegel the Elder, The Harvesters, 1565"></div>
+  <div class="wrap">
+    <div class="hero-content">
+      <div class="ref">
+        <span id="file-ref"></span>
+        <span class="clock-wrap"><span class="dot"></span>LDN <span class="clock" id="clock">--:--</span></span>
+      </div>
+      <h1 id="name"></h1>
+      <p class="lede" id="lede"></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="col">
+    <h2 class="section-label"><span id="section-title"></span><span>Status</span></h2>
+    <ol class="entries" id="entries"></ol>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <dl class="contact col">
+      <dt>Email</dt><dd><a id="email"></a></dd>
+      <dt>LinkedIn</dt><dd><a id="linkedin" target="_blank" rel="noopener">Oliver Green</a></dd>
+    </dl>
+    <p class="fine col"><span id="updated"></span><span id="credit"></span></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function $(id) { return document.getElementById(id); }
+
+  document.title = SITE.name;
+
+  // Ticker: two identical groups so translateX(-50%) loops seamlessly.
+  var track = $("ticker-track");
+  function group() {
+    var g = el("div", "ticker-group");
+    SITE.ticker.forEach(function (item, i) {
+      var up = i % 2 === 0;
+      var sep = el("span", "ticker-sep " + (up ? "up" : "down"), up ? "▲" : "▼");
+      sep.setAttribute("aria-hidden", "true");
+      g.appendChild(sep);
+      g.appendChild(el("span", "ticker-item", item));
+    });
+    return g;
+  }
+  track.appendChild(group());
+  var copy = group();
+  copy.setAttribute("aria-hidden", "true");
+  track.appendChild(copy);
+  // Constant, slow reading speed whatever the number of items.
+  function setSpeed() {
+    var w = track.firstChild.getBoundingClientRect().width;
+    track.style.animationDuration = Math.max(20, w / 40) + "s";
+  }
+  setSpeed();
+  if (document.fonts) document.fonts.ready.then(setSpeed);
+
+  // London clock
+  var clock = $("clock");
+  var fmt = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/London", hour: "2-digit", minute: "2-digit", hour12: false
+  });
+  function tickClock() { clock.textContent = fmt.format(new Date()); }
+  tickClock();
+  setInterval(tickClock, 15000);
+
+  // Text
+  $("file-ref").textContent = SITE.fileRef;
+  $("name").textContent = SITE.name;
+  $("lede").textContent = SITE.description;
+  $("section-title").textContent = SITE.sectionTitle;
+
+  // Entries
+  var list = $("entries");
+  SITE.entries.forEach(function (e, i) {
+    var li = el("li", "entry");
+    var row;
+    if (e.link) {
+      row = el("a", "entry-inner");
+      row.href = e.link; row.target = "_blank"; row.rel = "noopener";
+    } else {
+      row = el("div", "entry-inner");
+    }
+    row.appendChild(el("span", "entry-no", String(i + 1).padStart(2, "0")));
+    row.appendChild(el("span", "entry-title", e.title));
+    if (e.status) {
+      row.appendChild(el("span", "entry-status" + (/live|active/i.test(e.status) ? " live" : ""), e.status.toUpperCase()));
+    }
+    row.appendChild(el("p", "entry-text", e.text));
+    li.appendChild(row);
+    list.appendChild(li);
+  });
+
+  // Footer
+  var mail = $("email");
+  mail.textContent = SITE.email;
+  mail.href = "mailto:" + SITE.email;
+  $("linkedin").href = SITE.linkedin;
+  $("updated").textContent = "Last updated " + SITE.lastUpdated;
+  $("credit").textContent = SITE.artCredit;
+})();
+</script>
+</body>
+</html>

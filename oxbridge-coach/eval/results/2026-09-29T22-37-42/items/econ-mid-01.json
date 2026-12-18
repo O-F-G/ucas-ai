@@ -1,0 +1,103 @@
+{
+  "id": "econ-mid-01",
+  "subject": "economics",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic",
+    "no_critical_engagement",
+    "storytelling",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.1,
+    "quotationUse": 10
+  },
+  "avg": 7.3,
+  "chars": {
+    "1": 726,
+    "2": 633,
+    "3": 303
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "My grandparents were farmers, but my parents went to university and now work in finance."
+    ],
+    "criticalDensity": 0.18,
+    "reflectionDensity": 1.8
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My grandparents were farmers, but my parents went to university and now work in …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 303 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Lin's argument is accepted as 'convincing' without testing; what would a critic say?",
+      "verdict": "covered"
+    },
+    {
+      "point": "Middle-income trap essay conclusion is a generic policy wish",
+      "verdict": "missed"
+    },
+    {
+      "point": "Family story is fine as context but not analysed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Summer school and investment club not linked to what was learned",
+      "verdict": "missed"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "eng-sci-strong-04",
+  "subject": "engineering",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.7,
+    "quotationUse": 10
+  },
+  "avg": 7.34,
+  "chars": {
+    "1": 650,
+    "2": 784,
+    "3": 407
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.08
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the buoyancy calculation checked against the real procedure",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the consolidation surprise and what the student learnt",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the model tunnel experiment and metacentric height reflection",
+      "verdict": "covered"
+    },
+    {
+      "point": "'fascinating' used once; should not produce a generic or florid flag",
+      "verdict": "covered"
+    }
+  ]
+}

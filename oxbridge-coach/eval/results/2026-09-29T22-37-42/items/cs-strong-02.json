@@ -1,0 +1,84 @@
+{
+  "id": "cs-strong-02",
+  "subject": "computer_science",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 6.2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.5,
+    "quotationUse": 10
+  },
+  "avg": 8.14,
+  "chars": {
+    "1": 741,
+    "2": 812,
+    "3": 415
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 1.93,
+    "reflectionDensity": 1.01
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [
+          "You weigh arguments rather than summarise them, e.g. \"His chapters on complexity were the clearest explanation of P versus NP I have …\"."
+        ],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the loop-detector experiment that made the halting problem concrete",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the IA's honest limitation (tested on one timetable)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the qualified view of Aaronson",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag anything major",
+      "verdict": "covered"
+    }
+  ]
+}

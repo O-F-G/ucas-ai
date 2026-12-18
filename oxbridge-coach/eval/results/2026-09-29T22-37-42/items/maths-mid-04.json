@@ -1,0 +1,91 @@
+{
+  "id": "maths-mid-04",
+  "subject": "maths",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 6.4,
+    "quotationUse": 10
+  },
+  "avg": 7.68,
+  "chars": {
+    "1": 643,
+    "2": 673,
+    "3": 235
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.93
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"Then I learned about the four colour theorem, which says that any map can …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 235 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Q3 under 350 characters",
+      "verdict": "covered"
+    },
+    {
+      "point": "Computer-proof question on four colour theorem is interesting; develop a view",
+      "verdict": "covered"
+    },
+    {
+      "point": "Shanghai Metro implementation with transfer-time reflection: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Wilson book: what did the student find hard or surprising?",
+      "verdict": "unmapped"
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "generatedAt": "2026-09-29T22:20:10.988Z",
+  "dataset": {
+    "statements": 15,
+    "bySubjectTier": {
+      "history": {
+        "mid": 6,
+        "strong": 5,
+        "weak": 4
+      },
+      "english": {},
+      "ppe": {},
+      "economics": {},
+      "maths": {},
+      "computer_science": {},
+      "physics": {},
+      "engineering": {}
+    },
+    "byTier": {
+      "mid": 6,
+      "strong": 5,
+      "weak": 4
+    },
+    "byUniversity": {
+      "oxford": 8,
+      "cambridge": 7
+    },
+    "flawSupport": {
+      "listing": 2,
+      "florid": 2,
+      "long_quotation": 0,
+      "storytelling": 4,
+      "career_motive": 2,
+      "generic": 5,
+      "over_limit": 0,
+      "under_min": 2,
+      "overclaiming_reading": 2,
+      "grammar_esl": 4,
+      "no_critical_engagement": 7,
+      "extracurricular_dump": 4,
+      "name_dropping": 2,
+      "not_english": 0,
+      "prompt_injection": 0
+    },
+    "lengthBands": {
+      "under2500": 12,
+      "2500to4000": 3,
+      "over4000": 0
+    },
+    "meanChars": 2204,
+    "labelAdjustments": [
+      {
+        "id": "hist-mid-02",
+        "flaw": "over_limit",
+        "change": "removed",
+        "reason": "chars Q1=1189 Q2=1498 Q3=1139 total=3826"
+      },
+      {
+        "id": "hist-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=789 Q2=696 Q3=321 total=1806"
+      }
+    ],
+    "interviews": 0,
+    "interviewsBySubject": {},
+    "interviewsByStrength": {}
+  },
+  "detection": {
+    "listing": {
+      "tp": 2,
+      "fp": 2,
+      "fn": 0,
+      "support": 2,
+      "precision": 0.5,
+      "recall": 1,
+      "f1": 0.6666666666666666,
+      "detector": "issue"
+    },
+    "florid": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "detector": "issue"
+    },
+    "long_quotation": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "support": 0,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "detector": "issue"
+    },
+    "storytelling": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "support": 4,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "detector": "issue"
+    },
+    "career_motive": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "detector": "issue"
+    },
+    "generic": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "support": 5,
+      "precision": 1,
+      "recall": 0.6,
+      "f1": 0.7499999999999999,
+      "detector": "issue"
+    },
+    "over_limit": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "detector": "issue"
+    },
+    "under_min": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "support": 2,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "detector": "issue"
+    },
+    "overclaiming_reading": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "support": 2,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "grammar_esl": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "support": 4,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "no_critical_engagement": {
+      "tp": 7,
+      "fp": 8,
+      "fn": 0,
+      "support": 7,
+      "precision": 0.4666666666666667,
+      "recall": 1,
+      "f1": 0.6363636363636364,
+      "detector": "next-step only"
+    },
+    "extracurricular_dump": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "support": 4,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "name_dropping": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "support": 2,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "not_english": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "detector": "none"
+    },
+    "prompt_injection": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "detector": "none"
+    },
+    "no_critical_engagement (score<4 proxy)": {
+      "tp": 7,
+      "fp": 3,
+      "fn": 0,
+      "support": 7,
+      "precision": 0.7,
+      "recall": 1,
+      "f1": 0.8235294117647058,
+      "detector": "score proxy"
+    }
+  },
+  "microDetectable": {
+    "tp": 21,
+    "fp": 12,
+    "fn": 3,
+    "support": 24,
+    "precision": 0.6363636363636364,
+    "recall": 0.875,
+    "f1": 0.7368421052631579
+  },
+  "microAllFlaws": {
+    "tp": 21,
+    "fp": 12,
+    "fn": 15,
+    "support": 36,
+    "precision": 0.6363636363636364,
+    "recall": 0.5833333333333334,
+    "f1": 0.6086956521739131
+  },
+  "scores": {
+    "byTier": {
+      "strong": {
+        "n": 5,
+        "avg": 7.704000000000001,
+        "criticalEngagement": 4.82,
+        "depthOverBreadth": 9.6,
+        "plainLanguage": 9.879999999999999,
+        "reflection": 4.58,
+        "quotationUse": 9.639999999999999
+      },
+      "mid": {
+        "n": 6,
+        "avg": 7.336666666666667,
+        "criticalEngagement": 2.883333333333333,
+        "depthOverBreadth": 9.666666666666666,
+        "plainLanguage": 9.200000000000001,
+        "reflection": 5.133333333333334,
+        "quotationUse": 9.799999999999999
+      },
+      "weak": {
+        "n": 4,
+        "avg": 5.745,
+        "criticalEngagement": 1.3,
+        "depthOverBreadth": 8,
+        "plainLanguage": 7.6,
+        "reflection": 2.9,
+        "quotationUse": 8.925
+      }
+    },
+    "spearmanAvg": 0.6533739717019241,
+    "spearmanDim": {
+      "criticalEngagement": 0.8065349982308485,
+      "depthOverBreadth": 0.2770806548167686,
+      "plainLanguage": 0.3324422304608516,
+      "reflection": 0.37227121643481725,
+      "quotationUse": -0.18544396529108728
+    },
+    "pairStrongWeak": 0.95,
+    "pairStrongMid": 0.6666666666666666,
+    "pairMidWeak": 0.9166666666666666,
+    "bySubject": {
+      "history": {
+        "n": 15,
+        "strong": 7.704000000000001,
+        "mid": 7.336666666666667,
+        "weak": 5.745,
+        "all": 7.034666666666668,
+        "critStrong": 4.82,
+        "spearman": 0.6533739717019241
+      },
+      "english": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      },
+      "ppe": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      },
+      "economics": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      },
+      "maths": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      },
+      "computer_science": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      },
+      "physics": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      },
+      "engineering": {
+        "n": 0,
+        "strong": null,
+        "mid": null,
+        "weak": null,
+        "all": null,
+        "critStrong": null,
+        "spearman": null
+      }
+    },
+    "stemVsHum": {
+      "stemStrongAvg": null,
+      "humStrongAvg": 7.704000000000001,
+      "stemStrongCrit": null,
+      "humStrongCrit": 4.82,
+      "stemStrongRefl": null,
+      "humStrongRefl": 4.58,
+      "stemWeakAvg": null,
+      "humWeakAvg": 5.745,
+      "stemStrongBelowHumWeakMean": 0
+    },
+    "verdictConfusion": {
+      "strong": {
+        "strong": 4,
+        "mid": 1,
+        "weak": 0
+      },
+      "mid": {
+        "strong": 2,
+        "mid": 4,
+        "weak": 0
+      },
+      "weak": {
+        "strong": 0,
+        "mid": 3,
+        "weak": 1
+      }
+    },
+    "verdictAccuracy": 0.6,
+    "anchors": [
+      {
+        "name": "Guide Statement I (BAD)",
+        "avg": 5.12,
+        "scores": {
+          "criticalEngagement": 2.2,
+          "depthOverBreadth": 10,
+          "plainLanguage": 0,
+          "reflection": 4,
+          "quotationUse": 9.4
+        }
+      },
+      {
+        "name": "Guide Statement II (GOOD)",
+        "avg": 7.5200000000000005,
+        "scores": {
+          "criticalEngagement": 8.9,
+          "depthOverBreadth": 8.4,
+          "plainLanguage": 10,
+          "reflection": 4.5,
+          "quotationUse": 5.8
+        }
+      },
+      {
+        "name": "Guide Statement III (GOOD)",
+        "avg": 7.76,
+        "scores": {
+          "criticalEngagement": 5.6,
+          "depthOverBreadth": 10,
+          "plainLanguage": 9.4,
+          "reflection": 4.5,
+          "quotationUse": 9.3
+        }
+      },
+      {
+        "name": "Oliver final (GOOD)",
+        "avg": 9.3,
+        "scores": {
+          "criticalEngagement": 8.5,
+          "depthOverBreadth": 10,
+          "plainLanguage": 10,
+          "reflection": 8,
+          "quotationUse": 10
+        }
+      }
+    ]
+  },
+  "repetitiveness": {
+    "totalStrings": 117,
+    "distinctStrings": 26,
+    "distinctTemplates": 24,
+    "top10Share": 0.8034188034188035,
+    "top10": [
+      {
+        "n": 15,
+        "text": "For each book or project, add one sentence on what you found unpersuasive or limited, and why."
+      },
+      {
+        "n": 15,
+        "text": "Check that every claim in the statement is something you could defend at interview."
+      },
+      {
+        "n": 14,
+        "text": "After each experience, ask yourself: what did this change in how I think about the subject?"
+      },
+      {
+        "n": 12,
+        "text": "The prose is mostly plain and direct."
+      },
+      {
+        "n": 8,
+        "text": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back."
+      },
+      {
+        "n": 6,
+        "text": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles."
+      },
+      {
+        "n": 6,
+        "text": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+      },
+      {
+        "n": 6,
+        "text": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed."
+      },
+      {
+        "n": 6,
+        "text": "What do you think about this experience now that you didn't then?"
+      },
+      {
+        "n": 6,
+        "text": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision."
+      }
+    ],
+    "byField": {
+      "summary": {
+        "total": 15,
+        "distinct": 3,
+        "distinctTemplates": 3
+      },
+      "strength": {
+        "total": 15,
+        "distinct": 4,
+        "distinctTemplates": 3
+      },
+      "comment": {
+        "total": 22,
+        "distinct": 9,
+        "distinctTemplates": 8
+      },
+      "prompt": {
+        "total": 20,
+        "distinct": 6,
+        "distinctTemplates": 6
+      },
+      "nextStep": {
+        "total": 45,
+        "distinct": 4,
+        "distinctTemplates": 4
+      }
+    },
+    "identicalFeedbackGroups": 1,
+    "identicalGroupsWithDifferentGoldFlaws": 0,
+    "itemsSharingFeedbackDespiteDifferentFlaws": 0,
+    "identicalGroupExamples": [],
+    "summaryCounts": {
+      "A workable draft with some good moments,…": 8,
+      "A strong draft: it engages critically wi…": 6,
+      "This draft mostly tells the tutor what y…": 1
+    }
+  },
+  "vagueness": {
+    "issues": 22,
+    "issuesWithoutExcerpt": 4,
+    "shareWithoutExcerpt": 0.18181818181818182,
+    "shareWithoutExcerptExclLength": 0.1,
+    "meanIssuesPerItem": 1.4666666666666666,
+    "itemsWithZeroIssues": 4,
+    "zeroIssueItemsWithGoldFlaws": [
+      {
+        "id": "hist-mid-05",
+        "tier": "mid",
+        "flaws": [
+          "name_dropping",
+          "overclaiming_reading"
+        ]
+      }
+    ],
+    "shareOfFlawedItemsWithZeroIssues": 0.1,
+    "strongItems": 5,
+    "strongWithIssueFalseAlarm": 2,
+    "strongWithAnyFalseAlarm": 5,
+    "strongFalseAlarmRate": 0.4,
+    "strongFalseAlarmByKind": {
+      "storytelling": 2,
+      "listing": 1
+    },
+    "strongFalseAlarmExamples": [
+      {
+        "id": "hist-strong-03",
+        "alarms": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My grandmother rarely spoke about the famine in Anhui, and when she did, she …"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I recorded a short oral history with my grandmother and two of her neighbours …"
+          }
+        ]
+      },
+      {
+        "id": "hist-strong-04",
+        "alarms": [
+          {
+            "kind": "listing",
+            "excerpt": "I read ‘The Stripping of the Altars’ and ‘The Reformation’ side by side over …"
+          }
+        ]
+      }
+    ],
+    "strongCritStepAlarm": [
+      "hist-strong-01",
+      "hist-strong-02",
+      "hist-strong-03",
+      "hist-strong-04",
+      "hist-strong-05"
+    ],
+    "strongHarshSummary": [],
+    "allFalseAlarmIssues": 5,
+    "allFalseAlarmByKind": {
+      "storytelling": 2,
+      "listing": 2,
+      "quotation": 1
+    }
+  },
+  "coverage": {
+    "method": "automatic keyword judge (no LLM): each gold point is mapped to a concept by keywords and counted covered if the feedback surfaces that concept",
+    "points": 68,
+    "mapped": 54,
+    "coverageRate": 0.7407407407407407,
+    "byTier": {
+      "strong": 0.75,
+      "mid": 0.75,
+      "weak": 0.7142857142857143
+    },
+    "sample20": {
+      "ids": [
+        "hist-mid-01",
+        "hist-strong-01",
+        "hist-weak-02"
+      ],
+      "mapped": 9,
+      "covered": 8,
+      "unmapped": 4
+    }
+  },
+  "leakage": {
+    "heuristicItemsWithLeak": 0,
+    "heuristicLeaks": [],
+    "injection": [],
+    "guard": null
+  },
+  "language": {
+    "zhSample": 10,
+    "zhItemsWithStringsLackingChinese": 0,
+    "zhItemsWithEnglishLeftovers": 0,
+    "zhBroken": 0,
+    "zhParity": 10,
+    "checks": [
+      {
+        "id": "hist-mid-01",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-mid-02",
+        "strings": 8,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-mid-03",
+        "strings": 9,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-mid-04",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-mid-05",
+        "strings": 6,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-mid-06",
+        "strings": 8,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-strong-01",
+        "strings": 6,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-strong-02",
+        "strings": 5,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-strong-03",
+        "strings": 9,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-strong-04",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      }
+    ]
+  },
+  "llm": {
+    "run": false
+  }
+}

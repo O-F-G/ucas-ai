@@ -1,0 +1,91 @@
+{
+  "id": "eng-sci-mid-06",
+  "subject": "engineering",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.5,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7.9,
+    "quotationUse": 10
+  },
+  "avg": 8.28,
+  "chars": {
+    "1": 613,
+    "2": 526,
+    "3": 326
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.68,
+    "reflectionDensity": 2.72
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"I learned that printed parts are anisotropic: they are much weaker between layers than …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 326 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Anisotropy discovery with a tensile test IA: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Honest about loading precision",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Printing service could be reflected on (what failed, what users wanted)",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Video games/YouTube sentence weak",
+      "verdict": "unmapped"
+    }
+  ]
+}

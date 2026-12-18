@@ -1,0 +1,81 @@
+{
+  "id": "eng-strong-03",
+  "subject": "english",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.5,
+    "quotationUse": 9.7
+  },
+  "avg": 7.44,
+  "chars": {
+    "1": 694,
+    "2": 801,
+    "3": 481
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Diary of a Madman",
+      "My Last Duchess"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.52
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the frame/translation insight about Lu Xun",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the Browning/Ishiguro comparison and concession about genre",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag anything major",
+      "verdict": "covered"
+    }
+  ]
+}

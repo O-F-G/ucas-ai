@@ -1,0 +1,111 @@
+{
+  "id": "maths-weak-03",
+  "subject": "maths",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "listing",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "under_min",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 1.2,
+    "depthOverBreadth": 8,
+    "plainLanguage": 5.2,
+    "reflection": 4,
+    "quotationUse": 10
+  },
+  "avg": 5.68,
+  "chars": {
+    "1": 587,
+    "2": 422,
+    "3": 328
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i have always been interested",
+      "fascinating subject",
+      "in today's world",
+      "wide range of skills"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I read several popular mathematics books, such as Fermat's Last Theorem, The Man Who Knew Infinity, Humble Pi, How Not to Be Wrong and The Joy of x."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.75
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been interested",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 328 characters; UCAS requires at least 350."
+          },
+          {
+            "kind": "listing",
+            "excerpt": "I read several popular mathematics books, such as Fermat's Last Theorem, The Man Who …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Almost entirely generic ('used in every part of our life', 'AI and big data')",
+      "verdict": "covered"
+    },
+    {
+      "point": "List of five popular maths books with one generic sentence",
+      "verdict": "covered"
+    },
+    {
+      "point": "No mathematics discussed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Skills asserted not shown",
+      "verdict": "unmapped"
+    }
+  ]
+}

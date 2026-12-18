@@ -1,0 +1,114 @@
+{
+  "id": "eng-sci-weak-01",
+  "subject": "engineering",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "career_motive",
+    "no_critical_engagement",
+    "extracurricular_dump",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "career_motive",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 7.6,
+    "reflection": 2.5,
+    "quotationUse": 10
+  },
+  "avg": 6.42,
+  "chars": {
+    "1": 614,
+    "2": 344,
+    "3": 288
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i have always been fascinated",
+      "in today's world"
+    ],
+    "career": true,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been fascinated",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          },
+          {
+            "kind": "motivation",
+            "comment": "Career plans come through in your first answer. Tutors want to see interest in the subject for its own sake.",
+            "prompt": "If the subject led to no job at all, what would still make you want to study it?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 344 characters; UCAS requires at least 350."
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 288 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Generic ('art of turning dreams into reality', 'perfect subject for me')",
+      "verdict": "covered"
+    },
+    {
+      "point": "Career mention in Q1",
+      "verdict": "covered"
+    },
+    {
+      "point": "No engineering problem, project or reading discussed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Q3 is a list; work experience unexplained",
+      "verdict": "missed"
+    }
+  ]
+}

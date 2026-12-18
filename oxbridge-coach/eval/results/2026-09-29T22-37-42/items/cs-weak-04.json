@@ -1,0 +1,136 @@
+{
+  "id": "cs-weak-04",
+  "subject": "computer_science",
+  "tier": "weak",
+  "goldFlaws": [
+    "storytelling",
+    "listing",
+    "overclaiming_reading",
+    "extracurricular_dump",
+    "no_critical_engagement",
+    "generic",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "storytelling",
+    "listing",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "overclaiming_reading",
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 1.7,
+    "depthOverBreadth": 8,
+    "plainLanguage": 8.8,
+    "reflection": 0,
+    "quotationUse": 10
+  },
+  "avg": 5.7,
+  "chars": {
+    "1": 436,
+    "2": 565,
+    "3": 341
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "from an early age"
+    ],
+    "career": false,
+    "titles": [
+      "Hello World"
+    ],
+    "longQuotes": [],
+    "listingSentences": [
+      "I have also read books like Clean Code by Robert Martin, The Pragmatic Programmer, Code by Charles Petzold, Introduction to Algorithms, Structure and Interpretation of Computer Programs, Gödel, Escher, Bach and The Art of Computer Programming."
+    ],
+    "unreflectedStories": [
+      "When I was eight, my father bought me my first computer, and I spent hours exploring it.",
+      "I remember the excitement of typing my first line of code, a simple 'Hello World' program, when I was ten.",
+      "My father is a software engineer at Huawei, and he often brought me to his office, where I saw engineers working on 5G technology."
+    ],
+    "criticalDensity": 0.22,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "from an early age",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "When I was eight, my father bought me my first computer, and I spent …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I remember the excitement of typing my first line of code, a simple 'Hello …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I have also read books like Clean Code by Robert Martin, The Pragmatic Programmer, …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 341 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Childhood/father anecdote with no reflection",
+      "verdict": "covered"
+    },
+    {
+      "point": "Reading list includes SICP, TAOCP and GEB with no engagement: implausible and will be tested",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q3 is an extracurricular list",
+      "verdict": "covered"
+    },
+    {
+      "point": "The only project (a simple game) is not described",
+      "verdict": "unmapped"
+    }
+  ]
+}

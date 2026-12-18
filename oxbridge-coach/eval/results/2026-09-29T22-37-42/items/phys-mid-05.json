@@ -1,0 +1,99 @@
+{
+  "id": "phys-mid-05",
+  "subject": "physics",
+  "tier": "mid",
+  "goldFlaws": [
+    "grammar_esl",
+    "generic",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl",
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 6.5,
+    "quotationUse": 10
+  },
+  "avg": 7.7,
+  "chars": {
+    "1": 655,
+    "2": 598,
+    "3": 237
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 2.01
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"I became interested in physics when I learned Newton's laws in junior middle school, …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 237 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Frequent subject-verb agreement errors ('it explain', 'which show', 'This make', 'which introduce')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Generic motivation ('most fundamental science', 'learn from the best professors')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Circular motion experiment: errors are named but not analysed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Greene: 'difficult but interesting' is not engagement",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Q3 is under the minimum",
+      "verdict": "unmapped"
+    }
+  ]
+}

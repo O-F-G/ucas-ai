@@ -1,0 +1,91 @@
+{
+  "id": "maths-mid-02",
+  "subject": "maths",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7.9,
+    "quotationUse": 10
+  },
+  "avg": 8.06,
+  "chars": {
+    "1": 616,
+    "2": 627,
+    "3": 246
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.2,
+    "reflectionDensity": 2.68
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"I became interested in mathematics beyond school when I discovered the Monty Hall problem.\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 246 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Q3 is under 350 characters",
+      "verdict": "covered"
+    },
+    {
+      "point": "Monty Hall anecdote leads to reflection on intuition: reasonable",
+      "verdict": "missed"
+    },
+    {
+      "point": "Birthday problem IA has real work: say what was surprising about the approximation",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Random walk EE could be the centrepiece: what has been found so far?",
+      "verdict": "unmapped"
+    }
+  ]
+}

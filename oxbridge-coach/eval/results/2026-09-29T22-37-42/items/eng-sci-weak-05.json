@@ -1,0 +1,92 @@
+{
+  "id": "eng-sci-weak-05",
+  "subject": "engineering",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "extracurricular_dump",
+    "no_critical_engagement"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 8.8,
+    "reflection": 5.4,
+    "quotationUse": 10
+  },
+  "avg": 7.24,
+  "chars": {
+    "1": 535,
+    "2": 385,
+    "3": 475
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i have always been fascinated"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.43
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been fascinated",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Generic interest in 'technology and innovation'; describes the course rather than the student's thinking",
+      "verdict": "covered"
+    },
+    {
+      "point": "Wind turbine IA result stated without explanation (why medium wind speed?)",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Q3 is a CV list with no link to engineering",
+      "verdict": "missed"
+    }
+  ]
+}

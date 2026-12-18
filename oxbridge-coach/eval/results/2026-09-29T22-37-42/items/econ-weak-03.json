@@ -1,0 +1,115 @@
+{
+  "id": "econ-weak-03",
+  "subject": "economics",
+  "tier": "weak",
+  "goldFlaws": [
+    "florid",
+    "generic",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "surfacedFlaws": [
+    "florid",
+    "generic",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 1.6,
+    "depthOverBreadth": 8,
+    "plainLanguage": 4,
+    "reflection": 2.5,
+    "quotationUse": 10
+  },
+  "avg": 5.22,
+  "chars": {
+    "1": 703,
+    "2": 650,
+    "3": 409
+  },
+  "analysis": {
+    "florid": [
+      "captivated",
+      "delve",
+      "profoundly",
+      "ignited my passion"
+    ],
+    "generic": [
+      "i have always been fascinated"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "Beyond the syllabus, I have read Freakonomics, The Undercover Economist, Poor Economics, The Big Short, Capital in the Twenty-First Century, Nudge and The Armchair Economist."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0.17,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "florid",
+            "excerpt": "Economics has captivated me since I first encountered the invisible hand of Adam Smith.",
+            "comment": "Watch the vocabulary: \"captivated\", \"delve\", \"profoundly\", \"ignited my passion\". Words chosen to sound clever waste characters and can suggest you're struggling to be precise.",
+            "prompt": "How would you say this sentence out loud to a tutor across a table?"
+          },
+          {
+            "kind": "generic",
+            "excerpt": "i have always been fascinated",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "Beyond the syllabus, I have read Freakonomics, The Undercover Economist, Poor Economics, The Big …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Cliche-heavy, inflated opening ('captivated', 'profoundly elegant', 'ignited my passion', 'delve')",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q2 lists seven pop-economics books with one generic sentence",
+      "verdict": "covered"
+    },
+    {
+      "point": "No argument or position anywhere",
+      "verdict": "covered"
+    },
+    {
+      "point": "Essay competition mentioned but its argument not stated",
+      "verdict": "covered"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ppe-strong-01",
+  "subject": "ppe",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 5.1,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.3,
+    "quotationUse": 10
+  },
+  "avg": 7.88,
+  "chars": {
+    "1": 739,
+    "2": 1054,
+    "3": 439
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 1.43,
+    "reflectionDensity": 0.89
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the self-critical data exercise (selection issue, no causation)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the Rawls vs Harsanyi weighing",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the interviews as reflection linking abstract to lived experience",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag listing or florid",
+      "verdict": "covered"
+    }
+  ]
+}

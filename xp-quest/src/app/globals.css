@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("/fonts/PressStart2P-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@theme {
+  --font-pixel: "Press Start 2P", ui-monospace, monospace;
+  --color-ink: #0b1026;
+  --color-wood: #6b4226;
+  --color-wood-light: #a0663a;
+  --color-gold: #ffd54a;
+  --color-mana: #4ab3ff;
+  --color-life: #ff5a5a;
+  --color-leaf: #6ad04a;
+}
+
+html,
+body {
+  background: #0b1026;
+  color: #f4ecd8;
+  font-family: var(--font-pixel);
+  -webkit-font-smoothing: none;
+  image-rendering: pixelated;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Terraria-style inventory panel: dark translucent blue with a chunky stepped border. */
+.panel {
+  background: rgba(20, 32, 80, 0.82);
+  box-shadow:
+    0 0 0 3px #0b1026,
+    0 0 0 6px #3a4f9c,
+    0 0 0 9px #0b1026,
+    6px 6px 0 9px rgba(0, 0, 0, 0.35);
+}
+
+.slot {
+  background: rgba(56, 76, 160, 0.6);
+  box-shadow:
+    inset 2px 2px 0 rgba(255, 255, 255, 0.12),
+    inset -2px -2px 0 rgba(0, 0, 0, 0.35),
+    0 0 0 2px #0b1026;
+}
+
+.bar-track {
+  background: #1a1a2e;
+  box-shadow: 0 0 0 2px #0b1026, inset 0 2px 0 rgba(0, 0, 0, 0.5);
+}
+
+.bar-fill {
+  transition: width 900ms steps(12, end);
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.25), inset 0 -3px 0 rgba(0, 0, 0, 0.25);
+}
+
+.text-shadow-px {
+  text-shadow: 2px 2px 0 #000;
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.4); opacity: 0; }
+  60% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@keyframes float-up {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-40px); opacity: 0; }
+}
+
+@keyframes blink {
+  50% { opacity: 0.35; }
+}
+
+@keyframes chest-shake {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-6deg); }
+  75% { transform: rotate(6deg); }
+}
+
+.anim-pop { animation: pop-in 400ms steps(6, end) both; }
+.anim-float { animation: float-up 1.6s steps(16, end) forwards; }
+.anim-blink { animation: blink 1s steps(2, end) infinite; }
+.anim-shake { animation: chest-shake 300ms steps(4, end) 3; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: #3a4f9c; }
+::-webkit-scrollbar-track { background: #0b1026; }

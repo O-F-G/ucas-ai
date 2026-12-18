@@ -1,0 +1,84 @@
+{
+  "id": "eng-strong-02",
+  "subject": "english",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.3,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.4,
+    "quotationUse": 10
+  },
+  "avg": 7.34,
+  "chars": {
+    "1": 767,
+    "2": 819,
+    "3": 519
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "An Image of Africa"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.57,
+    "reflectionDensity": 0.47
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the divided position on Achebe vs Conrad",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise changing the Rhys argument after the supervisor's push (reflection)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag listing or storytelling",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q3 book club link to language is good; Ishiguro review argument is specific",
+      "verdict": "missed"
+    }
+  ]
+}

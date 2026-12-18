@@ -1,0 +1,78 @@
+{
+  "id": "eng-strong-04",
+  "subject": "english",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.8,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.5,
+    "quotationUse": 10
+  },
+  "avg": 7.46,
+  "chars": {
+    "1": 649,
+    "2": 858,
+    "3": 438
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.82,
+    "reflectionDensity": 0.51
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the double reading of Middlemarch's ending and the qualified view of feminist readings of Hardy",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the Mill/Eliot comparison",
+      "verdict": "covered"
+    },
+    {
+      "point": "Short quotation from Middlemarch paraphrased, not quoted at length; should not flag quotation",
+      "verdict": "covered"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "maths-weak-01",
+  "subject": "maths",
+  "tier": "weak",
+  "goldFlaws": [
+    "career_motive",
+    "generic",
+    "overclaiming_reading",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "career_motive",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic",
+    "overclaiming_reading"
+  ],
+  "falseAlarms": [
+    "storytelling"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 0.5,
+    "quotationUse": 10
+  },
+  "avg": 6.5,
+  "chars": {
+    "1": 647,
+    "2": 516,
+    "3": 276
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": true,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "My parents always told me that I have a talent for numbers."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My parents always told me that I have a talent for numbers.",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "motivation",
+            "comment": "Career plans come through in your first answer. Tutors want to see interest in the subject for its own sake.",
+            "prompt": "If the subject led to no job at all, what would still make you want to study it?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 276 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Claims to have self-studied real analysis, abstract algebra and topology ('not too difficult'): overclaiming that interviews will expose",
+      "verdict": "missed"
+    },
+    {
+      "point": "Prizes and speed listed instead of any mathematics",
+      "verdict": "missed"
+    },
+    {
+      "point": "Career (quant) motive",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q3 is short and self-promoting",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Generic 'queen of sciences' opening",
+      "verdict": "missed"
+    }
+  ]
+}

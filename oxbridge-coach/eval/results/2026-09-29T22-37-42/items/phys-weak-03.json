@@ -1,0 +1,106 @@
+{
+  "id": "phys-weak-03",
+  "subject": "physics",
+  "tier": "weak",
+  "goldFlaws": [
+    "career_motive",
+    "generic",
+    "listing",
+    "no_critical_engagement",
+    "grammar_esl",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "career_motive",
+    "generic",
+    "grammar_esl"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 1.2,
+    "depthOverBreadth": 8,
+    "plainLanguage": 10,
+    "reflection": 4.1,
+    "quotationUse": 10
+  },
+  "avg": 6.66,
+  "chars": {
+    "1": 538,
+    "2": 387,
+    "3": 341
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I have read some popular science books such as A Brief History of Time, The Elegant Universe, Six Easy Pieces, The Fabric of the Cosmos and Seven Brief Lessons on Physics."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.79
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 341 characters; UCAS requires at least 350."
+          },
+          {
+            "kind": "listing",
+            "excerpt": "I have read some popular science books such as A Brief History of Time, …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Motivation is national development and job prospects",
+      "verdict": "missed"
+    },
+    {
+      "point": "List of five popular physics books with no comment",
+      "verdict": "covered"
+    },
+    {
+      "point": "Olympiad and experiments mentioned but no physics explained",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "ESL ('My teachers says')",
+      "verdict": "missed"
+    }
+  ]
+}

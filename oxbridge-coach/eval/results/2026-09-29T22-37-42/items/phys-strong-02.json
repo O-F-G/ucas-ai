@@ -1,0 +1,97 @@
+{
+  "id": "phys-strong-02",
+  "subject": "physics",
+  "tier": "strong",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.6,
+    "quotationUse": 10
+  },
+  "avg": 6.92,
+  "chars": {
+    "1": 738,
+    "2": 838,
+    "3": 334
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "When I visited on a school trip, the guide said FAST can detect pulsars thousands of light years away."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.04
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "When I visited on a school trip, the guide said FAST can detect pulsars …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 334 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "School trip opening is reflected and leads to a physics question; should not flag storytelling",
+      "verdict": "missed"
+    },
+    {
+      "point": "Praise the Doppler IA self-correction (reflections) and the EE folding experiment",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise link between Bell Burnell's account and the risk of dismissing signals",
+      "verdict": "covered"
+    }
+  ]
+}

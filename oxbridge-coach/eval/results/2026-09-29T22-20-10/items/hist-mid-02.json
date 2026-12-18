@@ -1,0 +1,153 @@
+{
+  "id": "hist-mid-02",
+  "subject": "history",
+  "tier": "mid",
+  "goldFlaws": [
+    "listing",
+    "florid",
+    "extracurricular_dump"
+  ],
+  "surfacedFlaws": [
+    "florid",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 4,
+    "depthOverBreadth": 8,
+    "plainLanguage": 6.4,
+    "reflection": 4.1,
+    "quotationUse": 8.8
+  },
+  "avg": 6.26,
+  "chars": {
+    "1": 1189,
+    "2": 1498,
+    "3": 1139
+  },
+  "analysis": {
+    "florid": [
+      "captivated",
+      "multifaceted",
+      "profoundly"
+    ],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Blueprint for Armageddon"
+    ],
+    "longQuotes": [],
+    "listingSentences": [
+      "I also read Margaret MacMillan's The War That Ended Peace, Max Hastings' Catastrophe, Niall Ferguson's The Pity of War and Holger Herwig's The Marne, 1914, which each gave me a different angle on the war."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 1.25,
+    "reflectionDensity": 0.78
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "florid",
+            "excerpt": "The more I read, the more I realised that historians disagree profoundly about who …",
+            "comment": "Watch the vocabulary: \"captivated\", \"multifaceted\", \"profoundly\". Words chosen to sound clever waste characters and can suggest you're struggling to be precise.",
+            "prompt": "How would you say this sentence out loud to a tutor across a table?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I also read Margaret MacMillan's The War That Ended Peace, Max Hastings' Catastrophe, Niall …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "草稿可用，有一些亮点，但部分内容仍在描述而非论证。下面列出的是导师可能会质疑的地方。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "florid",
+            "excerpt": "The more I read, the more I realised that historians disagree profoundly about who …",
+            "comment": "注意用词：“captivated”、“multifaceted”、“profoundly”。为了显得聪明而用的词会浪费字符，还可能让人觉得你表达不够精准。",
+            "prompt": "如果面对面跟导师说这句话，你会怎么说？"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I also read Margaret MacMillan's The War That Ended Peace, Max Hastings' Catastrophe, Niall …",
+            "comment": "这里像在列书单。只列出几部作品而不加以评判，导师只能知道你见过这些书名。",
+            "prompt": "其中哪一本你真的能讨论十分钟？它哪里有问题，或改变了你的什么想法？"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Over the 4,000-character limit; must cut",
+      "verdict": "missed"
+    },
+    {
+      "point": "Good critical engagement with Clark vs Fischer and the Kaiser's marginal note: praise it",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "List of four war books in Q2 is name-checking with no evaluation",
+      "verdict": "covered"
+    },
+    {
+      "point": "Extracurricular list in Q3 (violin, DofE, primary school) has no link to history",
+      "verdict": "covered"
+    },
+    {
+      "point": "Mild florid/cliche wording ('captivated', 'multifaceted', 'profoundly')",
+      "verdict": "covered"
+    }
+  ]
+}

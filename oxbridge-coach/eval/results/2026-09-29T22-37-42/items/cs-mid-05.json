@@ -1,0 +1,83 @@
+{
+  "id": "cs-mid-05",
+  "subject": "computer_science",
+  "tier": "mid",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7.3,
+    "quotationUse": 10
+  },
+  "avg": 7.94,
+  "chars": {
+    "1": 706,
+    "2": 612,
+    "3": 360
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.18,
+    "reflectionDensity": 2.38
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"I learned that they use algorithms like Dijkstra's and A*, and that A* uses …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "A* admissibility discovery is genuine engagement: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Honest about CLRS difficulty: fine",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Logistics placement is linked to TSP: praise",
+      "verdict": "missed"
+    },
+    {
+      "point": "Q2 is generic in the middle ('solid foundation', 'developed my problem-solving skills')",
+      "verdict": "missed"
+    }
+  ]
+}

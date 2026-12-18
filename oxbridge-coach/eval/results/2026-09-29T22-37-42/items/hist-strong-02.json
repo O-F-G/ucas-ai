@@ -1,0 +1,84 @@
+{
+  "id": "hist-strong-02",
+  "subject": "history",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5,
+    "quotationUse": 10
+  },
+  "avg": 7.8,
+  "chars": {
+    "1": 913,
+    "2": 953,
+    "3": 537
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "California school"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.91,
+    "reflectionDensity": 1.25
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the argued position on Pomeranz vs Landes (doubts both, gives reasons)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the reflection on the supervisor's challenge (reconsidering a single source type)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not raise listing, florid or storytelling issues",
+      "verdict": "covered"
+    },
+    {
+      "point": "Could push for more of the student's own voice in Q3 lecture response",
+      "verdict": "covered"
+    }
+  ]
+}

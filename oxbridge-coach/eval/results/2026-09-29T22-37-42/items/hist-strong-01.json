@@ -1,0 +1,84 @@
+{
+  "id": "hist-strong-01",
+  "subject": "history",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 6.5,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.6,
+    "quotationUse": 9.5
+  },
+  "avg": 8.32,
+  "chars": {
+    "1": 938,
+    "2": 1062,
+    "3": 540
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 2.04,
+    "reflectionDensity": 1.57
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [
+          "You weigh arguments rather than summarise them, e.g. \"Economics has also been useful: when I read Pomeranz's claim that coal and colonies …\"."
+        ],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the specific disagreement with Lovell (underplays contemporary Qing writing) as real critical engagement",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the translation comparison of Lin Zexu's letter as working with primary sources",
+      "verdict": "covered"
+    },
+    {
+      "point": "Could note Q3 is shorter and the debating sentence is a skills claim; minor",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Should not flag listing or florid language",
+      "verdict": "covered"
+    }
+  ]
+}

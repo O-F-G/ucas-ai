@@ -1,0 +1,138 @@
+{
+  "id": "hist-mid-01",
+  "subject": "history",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic",
+    "no_critical_engagement",
+    "storytelling",
+    "grammar_esl",
+    "extracurricular_dump"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "storytelling",
+    "grammar_esl",
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2.9,
+    "depthOverBreadth": 10,
+    "plainLanguage": 8.8,
+    "reflection": 5.3,
+    "quotationUse": 10
+  },
+  "avg": 7.4,
+  "chars": {
+    "1": 759,
+    "2": 892,
+    "3": 468
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i have always been fascinated"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.42,
+    "reflectionDensity": 1.41
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been fascinated",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "草稿可用，有一些亮点，但部分内容仍在描述而非论证。下面列出的是导师可能会质疑的地方。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "行文大体朴实直接。"
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been fascinated",
+            "comment": "这句话任何申请人都能写，没有告诉导师任何关于你或你思考的信息。",
+            "prompt": "真正吸引你的是哪个具体的问题、时期、难题或文本？"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Figes and Fitzpatrick are summarised, not evaluated; ask what the student thinks of each argument",
+      "verdict": "covered"
+    },
+    {
+      "point": "Generic opening ('I have always been fascinated', 'History lets us understand')",
+      "verdict": "covered"
+    },
+    {
+      "point": "Hermitage visit is described but not reflected on",
+      "verdict": "missed"
+    },
+    {
+      "point": "Continuity essay is the most promising material: push for the student's own evidence and position",
+      "verdict": "covered"
+    },
+    {
+      "point": "Skills are asserted ('improved my skills of analysis') rather than shown",
+      "verdict": "unmapped"
+    }
+  ]
+}

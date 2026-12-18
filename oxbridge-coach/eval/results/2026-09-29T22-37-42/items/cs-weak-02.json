@@ -1,0 +1,96 @@
+{
+  "id": "cs-weak-02",
+  "subject": "computer_science",
+  "tier": "weak",
+  "goldFlaws": [
+    "grammar_esl",
+    "generic",
+    "career_motive",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl",
+    "generic",
+    "career_motive"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.1,
+    "quotationUse": 10
+  },
+  "avg": 7.22,
+  "chars": {
+    "1": 525,
+    "2": 419,
+    "3": 311
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.79
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 311 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Heavy ESL: tense errors ('I go to a summer camp... I learnt'), articles ('the loop', 'the further maths'), agreement ('app help', 'teacher say')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Motivation is national contribution and job demand, not the subject",
+      "verdict": "missed"
+    },
+    {
+      "point": "Calculator project described only as difficult then finished; what was learned?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Robot car could show algorithmic thinking if explained",
+      "verdict": "unmapped"
+    }
+  ]
+}

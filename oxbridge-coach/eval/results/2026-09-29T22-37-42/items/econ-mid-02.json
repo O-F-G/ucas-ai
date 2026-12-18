@@ -1,0 +1,102 @@
+{
+  "id": "econ-mid-02",
+  "subject": "economics",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "listing",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "listing",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.8,
+    "depthOverBreadth": 8,
+    "plainLanguage": 10,
+    "reflection": 9.4,
+    "quotationUse": 10
+  },
+  "avg": 8.04,
+  "chars": {
+    "1": 808,
+    "2": 641,
+    "3": 291
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "In my economics textbook, people are rational and always maximise their utility, but when I read Daniel Kahneman's Thinking, Fast and Slow, I learned that people often make decisions using quick and biased intuitions."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0.75,
+    "reflectionDensity": 3.44
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"In my economics textbook, people are rational and always maximise their utility, but when …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "In my economics textbook, people are rational and always maximise their utility, but when …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 291 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Cut the list down to the 2–3 works you know best and go deeper on those.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Kahneman engagement plus replication crisis caveat: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Alipay survey honestly acknowledges self-report limits: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Startup internship: what did it show about decision-making or behavioural economics?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Could be more specific about which model is contradicted",
+      "verdict": "unmapped"
+    }
+  ]
+}

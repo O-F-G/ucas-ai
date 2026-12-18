@@ -1,0 +1,142 @@
+{
+  "id": "hist-strong-03",
+  "subject": "history",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.3,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 1.6,
+    "quotationUse": 10
+  },
+  "avg": 6.78,
+  "chars": {
+    "1": 932,
+    "2": 1011,
+    "3": 602
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "My grandmother rarely spoke about the famine in Anhui, and when she did, she gave numbers that did not match anything I later read.",
+      "I recorded a short oral history with my grandmother and two of her neighbours for a school project, and learnt how differently the same village event could be remembered, and how people fill silences with later knowledge."
+    ],
+    "criticalDensity": 0.12,
+    "reflectionDensity": 1.57
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My grandmother rarely spoke about the famine in Anhui, and when she did, she …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "I recorded a short oral history with my grandmother and two of her neighbours …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "草稿可用，有一些亮点，但部分内容仍在描述而非论证。下面列出的是导师可能会质疑的地方。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "行文大体朴实直接。"
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My grandmother rarely spoke about the famine in Anhui, and when she did, she …",
+            "comment": "这是一个没有反思的故事。简短的起因可以写，但要说明你的理解因此发生了什么变化。",
+            "prompt": "现在回看这段经历，你有了哪些当时没有的想法？"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "I recorded a short oral history with my grandmother and two of her neighbours …",
+            "comment": "这是一个没有反思的故事。简短的起因可以写，但要说明你的理解因此发生了什么变化。",
+            "prompt": "现在回看这段经历，你有了哪些当时没有的想法？"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise weighing Yang vs Dikotter with a reason (caution, representativeness of sources)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise use of maths to understand demographic estimation as reflection on method",
+      "verdict": "covered"
+    },
+    {
+      "point": "Family anecdote in Q1 is reflected on, so should NOT be flagged as unreflected storytelling",
+      "verdict": "missed"
+    },
+    {
+      "point": "Could note erhu sentence has weak link to subject",
+      "verdict": "missed"
+    }
+  ]
+}

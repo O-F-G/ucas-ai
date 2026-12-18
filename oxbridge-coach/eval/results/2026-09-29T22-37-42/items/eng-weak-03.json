@@ -1,0 +1,96 @@
+{
+  "id": "eng-weak-03",
+  "subject": "english",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "grammar_esl",
+    "no_critical_engagement"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 8.8,
+    "reflection": 2.5,
+    "quotationUse": 10
+  },
+  "avg": 6.66,
+  "chars": {
+    "1": 663,
+    "2": 583,
+    "3": 372
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "in today's society"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "in today's society",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Heavy ESL errors ('many knowledges', 'a man who become', 'without subtitle')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Motivation centres on improving English and learning about Western culture, not literature",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Readings are moral summaries (Macbeth: don't be too ambitious) with no analysis",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Generic claims ('In today's society')",
+      "verdict": "covered"
+    }
+  ]
+}

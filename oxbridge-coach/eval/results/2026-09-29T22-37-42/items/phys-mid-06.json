@@ -1,0 +1,90 @@
+{
+  "id": "phys-mid-06",
+  "subject": "physics",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.9,
+    "quotationUse": 10
+  },
+  "avg": 7.38,
+  "chars": {
+    "1": 812,
+    "2": 575,
+    "3": 284
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.19
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 284 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Dark matter vs MOND with the Bullet Cluster argument: praise the position",
+      "verdict": "covered"
+    },
+    {
+      "point": "Rotation curve calculation is real work: say what assumptions were made",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Galaxy Zoo and spectra: what did the student learn from them?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Mostly solid; Q3 could be more reflective",
+      "verdict": "unmapped"
+    }
+  ]
+}

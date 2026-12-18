@@ -1,0 +1,99 @@
+{
+  "id": "ppe-mid-06",
+  "subject": "ppe",
+  "tier": "mid",
+  "goldFlaws": [
+    "storytelling",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "storytelling"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.8,
+    "quotationUse": 10
+  },
+  "avg": 7.44,
+  "chars": {
+    "1": 714,
+    "2": 709,
+    "3": 324
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "The Trolley Problem"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.17,
+    "reflectionDensity": 1.14
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 324 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Trolley problem opening moves quickly into reflection: acceptable",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Thomson: 'not sure it works for the loop case' should be explained",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Self-driving car IA has a position: praise",
+      "verdict": "covered"
+    },
+    {
+      "point": "Prisoner's dilemma/climate link is textbook; could be more original",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Closing sentence of Q3 is generic filler",
+      "verdict": "missed"
+    }
+  ]
+}

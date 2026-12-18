@@ -1,0 +1,111 @@
+{
+  "id": "econ-weak-05",
+  "subject": "economics",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "listing",
+    "no_critical_engagement",
+    "extracurricular_dump"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 1.2,
+    "depthOverBreadth": 8,
+    "plainLanguage": 8.8,
+    "reflection": 3.6,
+    "quotationUse": 10
+  },
+  "avg": 6.32,
+  "chars": {
+    "1": 1120,
+    "2": 1360,
+    "3": 1016
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i have always been interested"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I also read widely outside the classroom, including books such as Freakonomics by Steven Levitt, The Undercover Economist by Tim Harford, Why Nations Fail by Acemoglu and Robinson, and 23 Things They Don't Tell You About Capitalism by Ha-Joon Chang."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.57
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i have always been interested",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I also read widely outside the classroom, including books such as Freakonomics by Steven …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Over the 4,000-character limit",
+      "verdict": "missed"
+    },
+    {
+      "point": "Generic sentences throughout ('affects everyone's life', 'opens many doors')",
+      "verdict": "covered"
+    },
+    {
+      "point": "List of four books with one generic sentence, no evaluation",
+      "verdict": "covered"
+    },
+    {
+      "point": "Inequality observation is the one real question; develop it and cut the rest",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q3 is an activity list",
+      "verdict": "covered"
+    }
+  ]
+}

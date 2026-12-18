@@ -1,0 +1,88 @@
+{
+  "id": "cs-mid-04",
+  "subject": "computer_science",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic",
+    "career_motive"
+  ],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic",
+    "career_motive"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.1,
+    "quotationUse": 10
+  },
+  "avg": 7.42,
+  "chars": {
+    "1": 641,
+    "2": 509,
+    "3": 383
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.3
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Generic opening ('passionate about technology', 'digital age')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Career aim stated at the end of Q3 (and implicitly in Q1)",
+      "verdict": "missed"
+    },
+    {
+      "point": "Password manager: what design decision was hard? how was the key stored?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "CTF experience could show understanding of why the injection worked",
+      "verdict": "missed"
+    }
+  ]
+}

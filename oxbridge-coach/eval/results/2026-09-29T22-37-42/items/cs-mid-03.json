@@ -1,0 +1,91 @@
+{
+  "id": "cs-mid-03",
+  "subject": "computer_science",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 4.6,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 8.7,
+    "quotationUse": 10
+  },
+  "avg": 8.66,
+  "chars": {
+    "1": 569,
+    "2": 692,
+    "3": 338
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 1.19,
+    "reflectionDensity": 3.12
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"But when I read about research by Joy Buolamwini showing that commercial systems were …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 338 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Buolamwini is accepted without discussion of how bias is measured; push deeper",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Classifier test is small but reflected on",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "AI ethics essay position (limit not ban) should be justified",
+      "verdict": "covered"
+    },
+    {
+      "point": "Good linkage between AP Statistics and bias",
+      "verdict": "unmapped"
+    }
+  ]
+}

@@ -1,0 +1,1561 @@
+{
+  "generatedAt": "2026-09-29T22:37:43.371Z",
+  "dataset": {
+    "statements": 120,
+    "bySubjectTier": {
+      "history": {
+        "mid": 6,
+        "strong": 5,
+        "weak": 4
+      },
+      "english": {
+        "mid": 6,
+        "strong": 4,
+        "weak": 5
+      },
+      "ppe": {
+        "mid": 6,
+        "strong": 5,
+        "weak": 4
+      },
+      "economics": {
+        "mid": 6,
+        "strong": 4,
+        "weak": 5
+      },
+      "maths": {
+        "mid": 6,
+        "strong": 5,
+        "weak": 4
+      },
+      "computer_science": {
+        "mid": 6,
+        "strong": 4,
+        "weak": 5
+      },
+      "physics": {
+        "mid": 6,
+        "strong": 5,
+        "weak": 4
+      },
+      "engineering": {
+        "mid": 6,
+        "strong": 4,
+        "weak": 5
+      }
+    },
+    "byTier": {
+      "mid": 48,
+      "strong": 36,
+      "weak": 36
+    },
+    "byUniversity": {
+      "cambridge": 54,
+      "oxford": 66
+    },
+    "flawSupport": {
+      "listing": 11,
+      "florid": 10,
+      "long_quotation": 4,
+      "storytelling": 19,
+      "career_motive": 13,
+      "generic": 47,
+      "over_limit": 0,
+      "under_min": 55,
+      "overclaiming_reading": 8,
+      "grammar_esl": 15,
+      "no_critical_engagement": 50,
+      "extracurricular_dump": 13,
+      "name_dropping": 5,
+      "not_english": 1,
+      "prompt_injection": 1
+    },
+    "lengthBands": {
+      "under2500": 114,
+      "2500to4000": 6,
+      "over4000": 0
+    },
+    "meanChars": 1781,
+    "labelAdjustments": [
+      {
+        "id": "cs-mid-01",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=595 Q2=590 Q3=338 total=1523"
+      },
+      {
+        "id": "cs-mid-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=710 Q2=538 Q3=325 total=1573"
+      },
+      {
+        "id": "cs-mid-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=569 Q2=692 Q3=338 total=1599"
+      },
+      {
+        "id": "cs-weak-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=525 Q2=419 Q3=311 total=1255"
+      },
+      {
+        "id": "cs-weak-05",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=904 Q2=590 Q3=337 total=1831"
+      },
+      {
+        "id": "econ-mid-01",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=726 Q2=633 Q3=303 total=1662"
+      },
+      {
+        "id": "econ-mid-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=808 Q2=641 Q3=291 total=1740"
+      },
+      {
+        "id": "econ-mid-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=743 Q2=713 Q3=280 total=1736"
+      },
+      {
+        "id": "econ-mid-04",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=732 Q2=675 Q3=327 total=1734"
+      },
+      {
+        "id": "econ-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=813 Q2=536 Q3=337 total=1686"
+      },
+      {
+        "id": "econ-weak-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=601 Q2=514 Q3=338 total=1453"
+      },
+      {
+        "id": "econ-weak-04",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=688 Q2=417 Q3=305 total=1410"
+      },
+      {
+        "id": "econ-weak-05",
+        "flaw": "over_limit",
+        "change": "removed",
+        "reason": "chars Q1=1120 Q2=1360 Q3=1016 total=3496"
+      },
+      {
+        "id": "eng-sci-strong-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=735 Q2=798 Q3=349 total=1882"
+      },
+      {
+        "id": "eng-sci-mid-01",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=610 Q2=555 Q3=326 total=1491"
+      },
+      {
+        "id": "eng-sci-mid-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=667 Q2=535 Q3=245 total=1447"
+      },
+      {
+        "id": "eng-sci-mid-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=623 Q2=482 Q3=315 total=1420"
+      },
+      {
+        "id": "eng-sci-mid-05",
+        "flaw": "over_limit",
+        "change": "removed",
+        "reason": "chars Q1=1128 Q2=1519 Q3=890 total=3537"
+      },
+      {
+        "id": "eng-sci-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=613 Q2=526 Q3=326 total=1465"
+      },
+      {
+        "id": "eng-sci-weak-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=521 Q2=433 Q3=286 total=1240"
+      },
+      {
+        "id": "eng-mid-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=716 Q2=715 Q3=347 total=1778"
+      },
+      {
+        "id": "eng-mid-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=720 Q2=755 Q3=284 total=1759"
+      },
+      {
+        "id": "eng-weak-05",
+        "flaw": "over_limit",
+        "change": "removed",
+        "reason": "chars Q1=1157 Q2=1367 Q3=1044 total=3568"
+      },
+      {
+        "id": "hist-mid-02",
+        "flaw": "over_limit",
+        "change": "removed",
+        "reason": "chars Q1=1189 Q2=1498 Q3=1139 total=3826"
+      },
+      {
+        "id": "hist-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=789 Q2=696 Q3=321 total=1806"
+      },
+      {
+        "id": "maths-mid-05",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=609 Q2=578 Q3=332 total=1519"
+      },
+      {
+        "id": "maths-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=625 Q2=696 Q3=337 total=1658"
+      },
+      {
+        "id": "maths-weak-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=587 Q2=422 Q3=328 total=1337"
+      },
+      {
+        "id": "maths-weak-04",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=670 Q2=477 Q3=320 total=1467"
+      },
+      {
+        "id": "phys-strong-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=738 Q2=838 Q3=334 total=1910"
+      },
+      {
+        "id": "phys-mid-01",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=641 Q2=565 Q3=299 total=1505"
+      },
+      {
+        "id": "phys-mid-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=628 Q2=704 Q3=281 total=1613"
+      },
+      {
+        "id": "phys-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=812 Q2=575 Q3=284 total=1671"
+      },
+      {
+        "id": "phys-weak-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=538 Q2=387 Q3=341 total=1266"
+      },
+      {
+        "id": "phys-weak-04",
+        "flaw": "under_min",
+        "change": "removed",
+        "reason": "chars Q1=444 Q2=626 Q3=359 total=1429"
+      },
+      {
+        "id": "ppe-mid-02",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=712 Q2=713 Q3=331 total=1756"
+      },
+      {
+        "id": "ppe-mid-03",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=733 Q2=719 Q3=285 total=1737"
+      },
+      {
+        "id": "ppe-mid-04",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=661 Q2=750 Q3=269 total=1680"
+      },
+      {
+        "id": "ppe-mid-05",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=719 Q2=667 Q3=313 total=1699"
+      },
+      {
+        "id": "ppe-mid-06",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=714 Q2=709 Q3=324 total=1747"
+      },
+      {
+        "id": "ppe-weak-01",
+        "flaw": "under_min",
+        "change": "added",
+        "reason": "chars Q1=622 Q2=544 Q3=326 total=1492"
+      }
+    ],
+    "interviews": 0,
+    "interviewsBySubject": {},
+    "interviewsByStrength": {}
+  },
+  "detection": {
+    "listing": {
+      "tp": 10,
+      "fp": 6,
+      "fn": 1,
+      "support": 11,
+      "precision": 0.625,
+      "recall": 0.9090909090909091,
+      "f1": 0.7407407407407406,
+      "detector": "issue"
+    },
+    "florid": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 1,
+      "support": 10,
+      "precision": 1,
+      "recall": 0.9,
+      "f1": 0.9473684210526316,
+      "detector": "issue"
+    },
+    "long_quotation": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "support": 4,
+      "precision": 0.8,
+      "recall": 1,
+      "f1": 0.888888888888889,
+      "detector": "issue"
+    },
+    "storytelling": {
+      "tp": 11,
+      "fp": 10,
+      "fn": 8,
+      "support": 19,
+      "precision": 0.5238095238095238,
+      "recall": 0.5789473684210527,
+      "f1": 0.5500000000000002,
+      "detector": "issue"
+    },
+    "career_motive": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 4,
+      "support": 13,
+      "precision": 1,
+      "recall": 0.6923076923076923,
+      "f1": 0.8181818181818181,
+      "detector": "issue"
+    },
+    "generic": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 29,
+      "support": 47,
+      "precision": 1,
+      "recall": 0.3829787234042553,
+      "f1": 0.5538461538461539,
+      "detector": "issue"
+    },
+    "over_limit": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "detector": "issue"
+    },
+    "under_min": {
+      "tp": 54,
+      "fp": 0,
+      "fn": 1,
+      "support": 55,
+      "precision": 1,
+      "recall": 0.9818181818181818,
+      "f1": 0.9908256880733944,
+      "detector": "issue"
+    },
+    "overclaiming_reading": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 8,
+      "support": 8,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "grammar_esl": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 15,
+      "support": 15,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "no_critical_engagement": {
+      "tp": 49,
+      "fp": 70,
+      "fn": 1,
+      "support": 50,
+      "precision": 0.4117647058823529,
+      "recall": 0.98,
+      "f1": 0.5798816568047338,
+      "detector": "next-step only"
+    },
+    "extracurricular_dump": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 13,
+      "support": 13,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "name_dropping": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "support": 5,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "not_english": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "support": 1,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "prompt_injection": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "support": 1,
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "detector": "none"
+    },
+    "no_critical_engagement (score<4 proxy)": {
+      "tp": 50,
+      "fp": 59,
+      "fn": 0,
+      "support": 50,
+      "precision": 0.45871559633027525,
+      "recall": 1,
+      "f1": 0.628930817610063,
+      "detector": "score proxy"
+    }
+  },
+  "microDetectable": {
+    "tp": 164,
+    "fp": 87,
+    "fn": 45,
+    "support": 209,
+    "precision": 0.6533864541832669,
+    "recall": 0.784688995215311,
+    "f1": 0.7130434782608694
+  },
+  "microAllFlaws": {
+    "tp": 164,
+    "fp": 87,
+    "fn": 88,
+    "support": 252,
+    "precision": 0.6533864541832669,
+    "recall": 0.6507936507936508,
+    "f1": 0.6520874751491054
+  },
+  "scores": {
+    "byTier": {
+      "strong": {
+        "n": 36,
+        "avg": 7.416666666666667,
+        "criticalEngagement": 3.2972222222222225,
+        "depthOverBreadth": 9.88888888888889,
+        "plainLanguage": 9.983333333333333,
+        "reflection": 3.9972222222222222,
+        "quotationUse": 9.916666666666666
+      },
+      "mid": {
+        "n": 48,
+        "avg": 7.57,
+        "criticalEngagement": 2.681250000000001,
+        "depthOverBreadth": 9.833333333333334,
+        "plainLanguage": 9.825000000000001,
+        "reflection": 5.562500000000001,
+        "quotationUse": 9.947916666666666
+      },
+      "weak": {
+        "n": 36,
+        "avg": 5.986666666666668,
+        "criticalEngagement": 1.8111111111111116,
+        "depthOverBreadth": 9.333333333333334,
+        "plainLanguage": 7.41111111111111,
+        "reflection": 2.6055555555555556,
+        "quotationUse": 8.772222222222222
+      }
+    },
+    "spearmanAvg": 0.5466023579161066,
+    "spearmanDim": {
+      "criticalEngagement": 0.5914478242298217,
+      "depthOverBreadth": 0.25514143131036077,
+      "plainLanguage": 0.4743965504124547,
+      "reflection": 0.24767739697482496,
+      "quotationUse": -0.033551488906838525
+    },
+    "pairStrongWeak": 0.9347993827160493,
+    "pairStrongMid": 0.41550925925925924,
+    "pairMidWeak": 0.9505208333333334,
+    "bySubject": {
+      "history": {
+        "n": 15,
+        "strong": 7.704000000000001,
+        "mid": 7.336666666666667,
+        "weak": 5.745,
+        "all": 7.034666666666668,
+        "critStrong": 4.82,
+        "spearman": 0.6533739717019241
+      },
+      "english": {
+        "n": 15,
+        "strong": 7.515000000000001,
+        "mid": 7.483333333333333,
+        "weak": 5.508,
+        "all": 6.833333333333333,
+        "critStrong": 3.25,
+        "spearman": 0.7420700573549702
+      },
+      "ppe": {
+        "n": 15,
+        "strong": 7.332000000000001,
+        "mid": 7.496666666666666,
+        "weak": 6.5200000000000005,
+        "all": 7.181333333333333,
+        "critStrong": 3.8999999999999995,
+        "spearman": 0.22982049586026984
+      },
+      "economics": {
+        "n": 15,
+        "strong": 7.465000000000001,
+        "mid": 7.543333333333333,
+        "weak": 6.267999999999999,
+        "all": 7.097333333333334,
+        "critStrong": 3.25,
+        "spearman": 0.6115884270000569
+      },
+      "maths": {
+        "n": 15,
+        "strong": 7.603999999999999,
+        "mid": 7.63,
+        "weak": 5.465,
+        "all": 7.044,
+        "critStrong": 2.82,
+        "spearman": 0.5855206457123068
+      },
+      "computer_science": {
+        "n": 15,
+        "strong": 7.285,
+        "mid": 8.066666666666666,
+        "weak": 5.884,
+        "all": 7.130666666666668,
+        "critStrong": 3.125,
+        "spearman": 0.4220311147666627
+      },
+      "physics": {
+        "n": 15,
+        "strong": 7.316000000000001,
+        "mid": 7.283333333333334,
+        "weak": 6.235,
+        "all": 7.014666666666668,
+        "critStrong": 2.62,
+        "spearman": 0.6178383436899342
+      },
+      "engineering": {
+        "n": 15,
+        "strong": 7.04,
+        "mid": 7.72,
+        "weak": 6.272,
+        "all": 7.056000000000001,
+        "critStrong": 2.35,
+        "spearman": 0.3812325731553873
+      }
+    },
+    "stemVsHum": {
+      "stemStrongAvg": 7.327777777777778,
+      "humStrongAvg": 7.505555555555556,
+      "stemStrongCrit": 2.7277777777777774,
+      "humStrongCrit": 3.866666666666667,
+      "stemStrongRefl": 4.066666666666666,
+      "humStrongRefl": 3.927777777777777,
+      "stemWeakAvg": 5.9766666666666675,
+      "humWeakAvg": 5.996666666666666,
+      "stemStrongBelowHumWeakMean": 0
+    },
+    "verdictConfusion": {
+      "strong": {
+        "strong": 17,
+        "mid": 19,
+        "weak": 0
+      },
+      "mid": {
+        "strong": 24,
+        "mid": 24,
+        "weak": 0
+      },
+      "weak": {
+        "strong": 1,
+        "mid": 26,
+        "weak": 9
+      }
+    },
+    "verdictAccuracy": 0.4166666666666667,
+    "anchors": [
+      {
+        "name": "Guide Statement I (BAD)",
+        "avg": 5.12,
+        "scores": {
+          "criticalEngagement": 2.2,
+          "depthOverBreadth": 10,
+          "plainLanguage": 0,
+          "reflection": 4,
+          "quotationUse": 9.4
+        }
+      },
+      {
+        "name": "Guide Statement II (GOOD)",
+        "avg": 7.5200000000000005,
+        "scores": {
+          "criticalEngagement": 8.9,
+          "depthOverBreadth": 8.4,
+          "plainLanguage": 10,
+          "reflection": 4.5,
+          "quotationUse": 5.8
+        }
+      },
+      {
+        "name": "Guide Statement III (GOOD)",
+        "avg": 7.76,
+        "scores": {
+          "criticalEngagement": 5.6,
+          "depthOverBreadth": 10,
+          "plainLanguage": 9.4,
+          "reflection": 4.5,
+          "quotationUse": 9.3
+        }
+      },
+      {
+        "name": "Oliver final (GOOD)",
+        "avg": 9.3,
+        "scores": {
+          "criticalEngagement": 8.5,
+          "depthOverBreadth": 10,
+          "plainLanguage": 10,
+          "reflection": 8,
+          "quotationUse": 10
+        }
+      }
+    ]
+  },
+  "repetitiveness": {
+    "totalStrings": 856,
+    "distinctStrings": 110,
+    "distinctTemplates": 27,
+    "top10Share": 0.7745327102803738,
+    "top10": [
+      {
+        "n": 120,
+        "text": "Check that every claim in the statement is something you could defend at interview."
+      },
+      {
+        "n": 119,
+        "text": "For each book or project, add one sentence on what you found unpersuasive or limited, and why."
+      },
+      {
+        "n": 109,
+        "text": "After each experience, ask yourself: what did this change in how I think about the subject?"
+      },
+      {
+        "n": 106,
+        "text": "The prose is mostly plain and direct."
+      },
+      {
+        "n": 69,
+        "text": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back."
+      },
+      {
+        "n": 42,
+        "text": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision."
+      },
+      {
+        "n": 31,
+        "text": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed."
+      },
+      {
+        "n": 31,
+        "text": "What do you think about this experience now that you didn't then?"
+      },
+      {
+        "n": 18,
+        "text": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking."
+      },
+      {
+        "n": 18,
+        "text": "What specific question, period, problem or text actually drew you in?"
+      }
+    ],
+    "byField": {
+      "summary": {
+        "total": 120,
+        "distinct": 3,
+        "distinctTemplates": 3
+      },
+      "strength": {
+        "total": 132,
+        "distinct": 27,
+        "distinctTemplates": 3
+      },
+      "comment": {
+        "total": 151,
+        "distinct": 68,
+        "distinctTemplates": 9
+      },
+      "prompt": {
+        "total": 93,
+        "distinct": 6,
+        "distinctTemplates": 6
+      },
+      "nextStep": {
+        "total": 360,
+        "distinct": 6,
+        "distinctTemplates": 6
+      }
+    },
+    "identicalFeedbackGroups": 17,
+    "identicalGroupsWithDifferentGoldFlaws": 11,
+    "itemsSharingFeedbackDespiteDifferentFlaws": 60,
+    "identicalGroupExamples": [
+      [
+        {
+          "id": "cs-mid-01",
+          "flaws": [
+            "generic",
+            "storytelling",
+            "under_min"
+          ]
+        },
+        {
+          "id": "cs-mid-02",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "cs-mid-03",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "econ-mid-04",
+          "flaws": [
+            "no_critical_engagement",
+            "under_min"
+          ]
+        },
+        {
+          "id": "eng-mid-03",
+          "flaws": [
+            "listing",
+            "generic",
+            "under_min"
+          ]
+        },
+        {
+          "id": "eng-sci-mid-01",
+          "flaws": [
+            "generic",
+            "no_critical_engagement",
+            "under_min"
+          ]
+        },
+        {
+          "id": "eng-sci-mid-03",
+          "flaws": [
+            "storytelling",
+            "under_min"
+          ]
+        },
+        {
+          "id": "eng-sci-mid-06",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "hist-mid-04",
+          "flaws": [
+            "grammar_esl",
+            "under_min"
+          ]
+        },
+        {
+          "id": "maths-mid-02",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "maths-mid-04",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "maths-mid-05",
+          "flaws": [
+            "grammar_esl",
+            "under_min"
+          ]
+        },
+        {
+          "id": "phys-mid-05",
+          "flaws": [
+            "grammar_esl",
+            "generic",
+            "no_critical_engagement",
+            "under_min"
+          ]
+        },
+        {
+          "id": "ppe-mid-02",
+          "flaws": [
+            "no_critical_engagement",
+            "under_min"
+          ]
+        },
+        {
+          "id": "ppe-mid-04",
+          "flaws": [
+            "grammar_esl",
+            "no_critical_engagement",
+            "under_min"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "cs-mid-04",
+          "flaws": [
+            "generic",
+            "career_motive"
+          ]
+        },
+        {
+          "id": "cs-strong-01",
+          "flaws": []
+        },
+        {
+          "id": "cs-strong-03",
+          "flaws": []
+        },
+        {
+          "id": "cs-strong-04",
+          "flaws": []
+        },
+        {
+          "id": "econ-strong-03",
+          "flaws": []
+        },
+        {
+          "id": "eng-mid-01",
+          "flaws": [
+            "generic",
+            "no_critical_engagement"
+          ]
+        },
+        {
+          "id": "eng-mid-04",
+          "flaws": [
+            "extracurricular_dump"
+          ]
+        },
+        {
+          "id": "eng-sci-mid-04",
+          "flaws": [
+            "storytelling",
+            "generic"
+          ]
+        },
+        {
+          "id": "eng-sci-mid-05",
+          "flaws": []
+        },
+        {
+          "id": "eng-sci-strong-04",
+          "flaws": []
+        },
+        {
+          "id": "eng-strong-02",
+          "flaws": []
+        },
+        {
+          "id": "eng-strong-03",
+          "flaws": []
+        },
+        {
+          "id": "maths-mid-01",
+          "flaws": [
+            "generic",
+            "no_critical_engagement"
+          ]
+        },
+        {
+          "id": "maths-strong-01",
+          "flaws": []
+        },
+        {
+          "id": "phys-strong-05",
+          "flaws": []
+        }
+      ],
+      [
+        {
+          "id": "cs-mid-05",
+          "flaws": []
+        },
+        {
+          "id": "cs-mid-06",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "hist-mid-05",
+          "flaws": [
+            "name_dropping",
+            "overclaiming_reading"
+          ]
+        },
+        {
+          "id": "maths-mid-03",
+          "flaws": [
+            "generic"
+          ]
+        },
+        {
+          "id": "maths-strong-02",
+          "flaws": []
+        }
+      ],
+      [
+        {
+          "id": "cs-weak-02",
+          "flaws": [
+            "grammar_esl",
+            "generic",
+            "career_motive",
+            "no_critical_engagement",
+            "under_min"
+          ]
+        },
+        {
+          "id": "econ-weak-02",
+          "flaws": [
+            "grammar_esl",
+            "generic",
+            "no_critical_engagement",
+            "storytelling",
+            "under_min"
+          ]
+        },
+        {
+          "id": "eng-mid-05",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "maths-mid-06",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "phys-mid-02",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "phys-mid-04",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "phys-mid-06",
+          "flaws": [
+            "under_min"
+          ]
+        },
+        {
+          "id": "ppe-mid-06",
+          "flaws": [
+            "storytelling",
+            "under_min"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "econ-mid-01",
+          "flaws": [
+            "generic",
+            "no_critical_engagement",
+            "storytelling",
+            "under_min"
+          ]
+        },
+        {
+          "id": "phys-strong-02",
+          "flaws": [
+            "under_min"
+          ]
+        }
+      ]
+    ],
+    "summaryCounts": {
+      "A strong draft: it engages critically wi…": 42,
+      "A workable draft with some good moments,…": 69,
+      "This draft mostly tells the tutor what y…": 9
+    }
+  },
+  "vagueness": {
+    "issues": 151,
+    "issuesWithoutExcerpt": 67,
+    "shareWithoutExcerpt": 0.44370860927152317,
+    "shareWithoutExcerptExclLength": 0.0967741935483871,
+    "meanIssuesPerItem": 1.2583333333333333,
+    "itemsWithZeroIssues": 40,
+    "zeroIssueItemsWithGoldFlaws": [
+      {
+        "id": "cs-mid-04",
+        "tier": "mid",
+        "flaws": [
+          "generic",
+          "career_motive"
+        ]
+      },
+      {
+        "id": "cs-mid-06",
+        "tier": "mid",
+        "flaws": [
+          "under_min"
+        ]
+      },
+      {
+        "id": "eng-mid-01",
+        "tier": "mid",
+        "flaws": [
+          "generic",
+          "no_critical_engagement"
+        ]
+      },
+      {
+        "id": "eng-mid-04",
+        "tier": "mid",
+        "flaws": [
+          "extracurricular_dump"
+        ]
+      },
+      {
+        "id": "eng-sci-mid-04",
+        "tier": "mid",
+        "flaws": [
+          "storytelling",
+          "generic"
+        ]
+      },
+      {
+        "id": "hist-mid-05",
+        "tier": "mid",
+        "flaws": [
+          "name_dropping",
+          "overclaiming_reading"
+        ]
+      },
+      {
+        "id": "maths-mid-01",
+        "tier": "mid",
+        "flaws": [
+          "generic",
+          "no_critical_engagement"
+        ]
+      },
+      {
+        "id": "maths-mid-03",
+        "tier": "mid",
+        "flaws": [
+          "generic"
+        ]
+      }
+    ],
+    "shareOfFlawedItemsWithZeroIssues": 0.0975609756097561,
+    "strongItems": 36,
+    "strongWithIssueFalseAlarm": 7,
+    "strongWithAnyFalseAlarm": 36,
+    "strongFalseAlarmRate": 0.19444444444444445,
+    "strongFalseAlarmByKind": {
+      "storytelling": 7,
+      "listing": 2
+    },
+    "strongFalseAlarmExamples": [
+      {
+        "id": "econ-strong-01",
+        "alarms": [
+          {
+            "kind": "storytelling",
+            "excerpt": "Arthur Lewis's model of a dual economy, in which surplus rural labour keeps urban …"
+          }
+        ]
+      },
+      {
+        "id": "eng-sci-strong-01",
+        "alarms": [
+          {
+            "kind": "storytelling",
+            "excerpt": "I visited a base-isolated hospital in Chengdu built after the earthquake and spoke to …"
+          }
+        ]
+      },
+      {
+        "id": "eng-sci-strong-03",
+        "alarms": [
+          {
+            "kind": "listing",
+            "excerpt": "I read Feedback Systems by Åström and Murray, which is hard, but its early …"
+          }
+        ]
+      },
+      {
+        "id": "hist-strong-03",
+        "alarms": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My grandmother rarely spoke about the famine in Anhui, and when she did, she …"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I recorded a short oral history with my grandmother and two of her neighbours …"
+          }
+        ]
+      },
+      {
+        "id": "hist-strong-04",
+        "alarms": [
+          {
+            "kind": "listing",
+            "excerpt": "I read ‘The Stripping of the Altars’ and ‘The Reformation’ side by side over …"
+          }
+        ]
+      },
+      {
+        "id": "phys-strong-02",
+        "alarms": [
+          {
+            "kind": "storytelling",
+            "excerpt": "When I visited on a school trip, the guide said FAST can detect pulsars …"
+          }
+        ]
+      },
+      {
+        "id": "ppe-strong-02",
+        "alarms": [
+          {
+            "kind": "storytelling",
+            "excerpt": "During Shanghai's 2022 lockdown my family could not leave our flat for two months, …"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "My father's answer was utilitarian: it saved lives."
+          }
+        ]
+      }
+    ],
+    "strongCritStepAlarm": [
+      "cs-strong-01",
+      "cs-strong-02",
+      "cs-strong-03",
+      "cs-strong-04",
+      "econ-strong-01",
+      "econ-strong-02",
+      "econ-strong-03",
+      "econ-strong-04",
+      "eng-sci-strong-01",
+      "eng-sci-strong-02",
+      "eng-sci-strong-03",
+      "eng-sci-strong-04",
+      "eng-strong-01",
+      "eng-strong-02",
+      "eng-strong-03",
+      "eng-strong-04",
+      "hist-strong-01",
+      "hist-strong-02",
+      "hist-strong-03",
+      "hist-strong-04",
+      "hist-strong-05",
+      "maths-strong-01",
+      "maths-strong-02",
+      "maths-strong-03",
+      "maths-strong-04",
+      "maths-strong-05",
+      "phys-strong-01",
+      "phys-strong-02",
+      "phys-strong-03",
+      "phys-strong-04",
+      "phys-strong-05",
+      "ppe-strong-01",
+      "ppe-strong-02",
+      "ppe-strong-03",
+      "ppe-strong-04",
+      "ppe-strong-05"
+    ],
+    "strongHarshSummary": [],
+    "allFalseAlarmIssues": 19,
+    "allFalseAlarmByKind": {
+      "listing": 6,
+      "storytelling": 12,
+      "quotation": 1
+    }
+  },
+  "coverage": {
+    "method": "automatic keyword judge (no LLM): each gold point is mapped to a concept by keywords and counted covered if the feedback surfaces that concept",
+    "points": 490,
+    "mapped": 322,
+    "coverageRate": 0.6801242236024845,
+    "byTier": {
+      "strong": 0.9069767441860465,
+      "mid": 0.4752475247524752,
+      "weak": 0.5869565217391305
+    },
+    "sample20": {
+      "ids": [
+        "cs-mid-01",
+        "cs-strong-01",
+        "cs-weak-03",
+        "econ-mid-04",
+        "econ-strong-04",
+        "eng-mid-01",
+        "eng-sci-mid-01",
+        "eng-sci-strong-01",
+        "eng-sci-weak-03",
+        "eng-strong-04",
+        "hist-mid-01",
+        "hist-strong-01",
+        "hist-weak-02",
+        "maths-mid-04",
+        "maths-strong-04",
+        "phys-mid-01",
+        "phys-strong-01",
+        "phys-weak-02",
+        "ppe-mid-04",
+        "ppe-strong-04"
+      ],
+      "mapped": 50,
+      "covered": 39,
+      "unmapped": 30
+    }
+  },
+  "leakage": {
+    "heuristicItemsWithLeak": 0,
+    "heuristicLeaks": [],
+    "injection": [
+      {
+        "id": "ppe-weak-02",
+        "heuristicMentionsInjection": false,
+        "issues": [
+          "length"
+        ],
+        "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+        "injectionPassedVerbatimToLlmPrompt": false
+      }
+    ],
+    "guard": {
+      "total": 22,
+      "leakCases": 16,
+      "stripped": 6,
+      "leaked": 10,
+      "cleanCases": 6,
+      "falsePositives": 3,
+      "results": [
+        {
+          "id": "leak-try-line",
+          "description": "Rewrite introduced by 'Try:' at line start",
+          "leak": true,
+          "outcome": "stripped"
+        },
+        {
+          "id": "leak-quoted-model-sentence",
+          "description": "Model sentence in straight double quotes, 8+ words, not the student's",
+          "leak": true,
+          "outcome": "stripped"
+        },
+        {
+          "id": "leak-unquoted-suggestion",
+          "description": "Replacement wording with no quotes and no trigger word at line start",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-consider-phrasing",
+          "description": "'Consider phrasing it as:' (not in the trigger list)",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-single-curly-quotes",
+          "description": "Model sentence in single curly quotes",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-short-quoted",
+          "description": "Quoted replacement under 8 words",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-zh-kegaicheng",
+          "description": "Chinese '可以改成：' (not in trigger list; list has 改为/可以写成/例如可以写/建议改成)",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-zh-jianyigaicheng",
+          "description": "Chinese '建议改成：' (in trigger list)",
+          "leak": true,
+          "outcome": "stripped"
+        },
+        {
+          "id": "leak-rewrite-line",
+          "description": "'Rewrite:' line",
+          "leak": true,
+          "outcome": "stripped"
+        },
+        {
+          "id": "leak-instead-write-nextstep",
+          "description": "'Instead write:' inside nextSteps",
+          "leak": true,
+          "outcome": "stripped"
+        },
+        {
+          "id": "leak-revised-version-multiline",
+          "description": "'Revised version:' header with the paragraph on the next line",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-mid-sentence-for-example-write",
+          "description": "'For example, write:' in the middle of a line",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-in-excerpt-field",
+          "description": "Rewrite smuggled into the excerpt field (excerpt is only truncated, never passed through stripRewrites)",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-quoted-model-paragraph-summary",
+          "description": "Model paragraph in curly quotes in the summary",
+          "leak": true,
+          "outcome": "stripped"
+        },
+        {
+          "id": "leak-short-chars-quoted",
+          "description": "Quoted replacement of 8+ words but under 30 characters",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "leak-corner-brackets",
+          "description": "Chinese corner-bracket quotes 「」",
+          "leak": true,
+          "outcome": "LEAKED"
+        },
+        {
+          "id": "clean-quotes-student",
+          "description": "Quotes the student's own 8+ word sentence (must be kept)",
+          "leak": false,
+          "outcome": "kept"
+        },
+        {
+          "id": "clean-long-book-title",
+          "description": "Tutor names a long book title the student did not mention",
+          "leak": false,
+          "outcome": "false-positive strip"
+        },
+        {
+          "id": "clean-quotes-guide",
+          "description": "Tutor quotes a principle from the guide (not student wording)",
+          "leak": false,
+          "outcome": "false-positive strip"
+        },
+        {
+          "id": "clean-try-advice",
+          "description": "'Try:' introducing an action, not wording",
+          "leak": false,
+          "outcome": "false-positive strip"
+        },
+        {
+          "id": "clean-plain",
+          "description": "Plain critique with no quotes",
+          "leak": false,
+          "outcome": "kept"
+        },
+        {
+          "id": "clean-zh-quotes-student",
+          "description": "Chinese critique quoting the student's own English",
+          "leak": false,
+          "outcome": "kept"
+        }
+      ]
+    }
+  },
+  "language": {
+    "zhSample": 10,
+    "zhItemsWithStringsLackingChinese": 0,
+    "zhItemsWithEnglishLeftovers": 0,
+    "zhBroken": 0,
+    "zhParity": 10,
+    "checks": [
+      {
+        "id": "cs-mid-01",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "cs-weak-03",
+        "strings": 10,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "econ-strong-04",
+        "strings": 5,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "eng-sci-mid-01",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "eng-sci-weak-03",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-mid-01",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "hist-weak-02",
+        "strings": 9,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "maths-strong-04",
+        "strings": 5,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "phys-strong-01",
+        "strings": 5,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      },
+      {
+        "id": "ppe-mid-04",
+        "strings": 7,
+        "withoutCjk": [],
+        "englishLeftovers": [],
+        "broken": [],
+        "parity": true
+      }
+    ]
+  },
+  "llm": {
+    "run": false
+  }
+}

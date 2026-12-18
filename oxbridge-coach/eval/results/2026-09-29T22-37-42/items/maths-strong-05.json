@@ -1,0 +1,82 @@
+{
+  "id": "maths-strong-05",
+  "subject": "maths",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.6,
+    "quotationUse": 10
+  },
+  "avg": 7.52,
+  "chars": {
+    "1": 600,
+    "2": 747,
+    "3": 417
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.9,
+    "reflectionDensity": 0.57
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Opening is a problem, not a personal anecdote; should not flag storytelling",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the IA reflection (Sprague-Grundy 'felt like cheating' then convinced)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the critique of Polya's heuristics",
+      "verdict": "covered"
+    },
+    {
+      "point": "Critical engagement should be recognised even without humanities vocabulary",
+      "verdict": "missed"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "maths-mid-01",
+  "subject": "maths",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic",
+    "no_critical_engagement"
+  ],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.5,
+    "quotationUse": 10
+  },
+  "avg": 6.9,
+  "chars": {
+    "1": 759,
+    "2": 550,
+    "3": 380
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Enthusiasm and prizes but no mathematics actually worked through",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Singh and du Sautoy are popular accounts; mentioned for inspiration only",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Say which STEP problem was hard and what the student learned from it",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Generic opening ('every problem has a correct answer', 'always been my favourite')",
+      "verdict": "missed"
+    }
+  ]
+}

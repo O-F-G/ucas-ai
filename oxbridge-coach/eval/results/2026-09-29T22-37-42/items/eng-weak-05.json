@@ -1,0 +1,130 @@
+{
+  "id": "eng-weak-05",
+  "subject": "english",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "florid",
+    "listing",
+    "overclaiming_reading",
+    "storytelling",
+    "no_critical_engagement",
+    "extracurricular_dump"
+  ],
+  "surfacedFlaws": [
+    "florid",
+    "generic",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "overclaiming_reading",
+    "storytelling",
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 1.2,
+    "depthOverBreadth": 8,
+    "plainLanguage": 0,
+    "reflection": 4.2,
+    "quotationUse": 10
+  },
+  "avg": 4.68,
+  "chars": {
+    "1": 1157,
+    "2": 1367,
+    "3": 1044
+  },
+  "analysis": {
+    "florid": [
+      "enthralled",
+      "captivated",
+      "multifaceted",
+      "delve",
+      "ignited my passion"
+    ],
+    "generic": [
+      "from an early age",
+      "i have always been fascinated",
+      "fascinating subject",
+      "in an increasingly global"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I have also read beyond the syllabus, including works by Dostoevsky, Tolstoy, Kafka, Márquez, Murakami and Mo Yan, which have broadened my understanding of world literature and helped me to see English literature in a global context."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.84
+  },
+  "feedbackEn": {
+    "summary": "This draft mostly tells the tutor what you've read or done rather than what you think. Focus on fewer works and your own judgements about them.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "florid",
+            "excerpt": "These moments ignited my passion for literature, and when I began to learn English …",
+            "comment": "Watch the vocabulary: \"enthralled\", \"captivated\", \"multifaceted\", \"delve\", \"ignited my passion\". Words chosen to sound clever waste characters and can suggest you're struggling to be precise.",
+            "prompt": "How would you say this sentence out loud to a tutor across a table?"
+          },
+          {
+            "kind": "generic",
+            "excerpt": "from an early age",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I have also read beyond the syllabus, including works by Dostoevsky, Tolstoy, Kafka, Márquez, …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "Read the statement aloud and mark every word you wouldn't use when speaking.",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Over the 4,000-character limit",
+      "verdict": "missed"
+    },
+    {
+      "point": "Generic, cliche-heavy opening ('From an early age', 'ignited my passion', 'mirror... lamp')",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q2 lists a whole syllabus plus Dostoevsky/Tolstoy/Kafka/Marquez/Murakami/Mo Yan with no engagement",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Coursework topic is the only place for analysis and it is only described",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Q3 skills/extracurricular list without reflection",
+      "verdict": "covered"
+    }
+  ]
+}

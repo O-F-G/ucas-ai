@@ -1,0 +1,101 @@
+{
+  "id": "ppe-strong-02",
+  "subject": "ppe",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.6,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 0,
+    "quotationUse": 10
+  },
+  "avg": 6.72,
+  "chars": {
+    "1": 714,
+    "2": 902,
+    "3": 402
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "During Shanghai's 2022 lockdown my family could not leave our flat for two months, and the question my parents argued about every evening was whether the policy was justified.",
+      "My father's answer was utilitarian: it saved lives.",
+      "My mother's was that nobody had been asked."
+    ],
+    "criticalDensity": 0.74,
+    "reflectionDensity": 0.99
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "During Shanghai's 2022 lockdown my family could not leave our flat for two months, …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "My father's answer was utilitarian: it saved lives.",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Family argument opening is reflected on and leads to a philosophical problem; should not flag storytelling",
+      "verdict": "missed"
+    },
+    {
+      "point": "Praise the critique of Mill's harm principle (needs a theory of risk)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the IA's challenge to the textbook claim about platforms",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the qualification of Weber",
+      "verdict": "covered"
+    }
+  ]
+}

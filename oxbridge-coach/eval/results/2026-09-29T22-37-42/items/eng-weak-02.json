@@ -1,0 +1,108 @@
+{
+  "id": "eng-weak-02",
+  "subject": "english",
+  "tier": "weak",
+  "goldFlaws": [
+    "long_quotation",
+    "no_critical_engagement",
+    "generic"
+  ],
+  "surfacedFlaws": [
+    "long_quotation",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.5,
+    "quotationUse": 0
+  },
+  "avg": 4.9,
+  "chars": {
+    "1": 582,
+    "2": 817,
+    "3": 427
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [
+      40,
+      21,
+      14,
+      39,
+      15,
+      23,
+      15
+    ],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "This draft mostly tells the tutor what you've read or done rather than what you think. Focus on fewer works and your own judgements about them.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "quotation",
+            "excerpt": "a woman must have money and a room of her …",
+            "comment": "A 40-word quotation. Every character of someone else's words is one fewer for your own ideas.",
+            "prompt": "What is your own point about this idea? Could a short reference to the author carry it instead?"
+          },
+          {
+            "kind": "quotation",
+            "excerpt": "We die. That may be the meaning of life. But …",
+            "comment": "A 21-word quotation. Every character of someone else's words is one fewer for your own ideas.",
+            "prompt": "What is your own point about this idea? Could a short reference to the author carry it instead?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "Replace long quotations with your own summary of the idea and your response to it.",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Dominated by long quotations; a large share of the characters are other people's words",
+      "verdict": "missed"
+    },
+    {
+      "point": "Each quotation is followed by a one-line paraphrase, not analysis",
+      "verdict": "covered"
+    },
+    {
+      "point": "Famous lines (Gatsby ending, 'To be or not to be') signal shallow reading",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Q3 is short on activity and links",
+      "verdict": "unmapped"
+    }
+  ]
+}

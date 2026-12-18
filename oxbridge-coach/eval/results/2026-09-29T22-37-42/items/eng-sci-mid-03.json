@@ -1,0 +1,94 @@
+{
+  "id": "eng-sci-mid-03",
+  "subject": "engineering",
+  "tier": "mid",
+  "goldFlaws": [
+    "storytelling",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "storytelling"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 8.1,
+    "quotationUse": 10
+  },
+  "avg": 8.02,
+  "chars": {
+    "1": 623,
+    "2": 482,
+    "3": 315
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 2.81
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"When I visited it with my school, I was impressed by its size, and …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 315 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Dam visit leads to a reflection on social cost: acceptable but general",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Power calculation is real but routine; any discrepancy?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Water rocket nozzle result: explain why medium was best (thrust vs duration)",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Plastic campaign unlinked",
+      "verdict": "unmapped"
+    }
+  ]
+}

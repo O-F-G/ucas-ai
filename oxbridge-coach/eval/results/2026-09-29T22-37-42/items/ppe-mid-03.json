@@ -1,0 +1,105 @@
+{
+  "id": "ppe-mid-03",
+  "subject": "ppe",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "listing",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "listing",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 6,
+    "depthOverBreadth": 8,
+    "plainLanguage": 10,
+    "reflection": 3.6,
+    "quotationUse": 10
+  },
+  "avg": 7.52,
+  "chars": {
+    "1": 733,
+    "2": 719,
+    "3": 285
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Famine, Affluence, and Morality"
+    ],
+    "longQuotes": [],
+    "listingSentences": [
+      "I read Bernard Williams' criticism of utilitarianism, which says that it ignores personal integrity, and I found this interesting but hard to understand."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 2.18,
+    "reflectionDensity": 0.57
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [
+          "You weigh arguments rather than summarise them, e.g. \"I argued that it is, but that a weaker version, where we give a …\"."
+        ],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I read Bernard Williams' criticism of utilitarianism, which says that it ignores personal integrity, …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 285 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Singer engagement shows a real tension: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Williams is mentioned as 'interesting but hard to understand' - either engage or cut",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Moyo vs Singer is a promising link to develop into an argument",
+      "verdict": "missed"
+    },
+    {
+      "point": "Tennis/violin sentence has no link",
+      "verdict": "missed"
+    }
+  ]
+}

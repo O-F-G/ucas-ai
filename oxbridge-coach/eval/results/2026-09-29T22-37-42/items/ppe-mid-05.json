@@ -1,0 +1,105 @@
+{
+  "id": "ppe-mid-05",
+  "subject": "ppe",
+  "tier": "mid",
+  "goldFlaws": [
+    "listing",
+    "florid",
+    "overclaiming_reading",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "florid",
+    "overclaiming_reading"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 8,
+    "plainLanguage": 10,
+    "reflection": 3.7,
+    "quotationUse": 10
+  },
+  "avg": 6.82,
+  "chars": {
+    "1": 719,
+    "2": 667,
+    "3": 313
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I also enjoy reading and I have read books like Sophie's World, The Communist Manifesto, The Prince, Leviathan, The Social Contract and The Wealth of Nations."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0.53,
+    "reflectionDensity": 0.59
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 313 characters; UCAS requires at least 350."
+          },
+          {
+            "kind": "listing",
+            "excerpt": "I also enjoy reading and I have read books like Sophie's World, The Communist …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Plato/Popper/scholar-officials comparison is the best part: develop an objection to Popper",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q3 ends with a list of six canonical books with no engagement",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q2 is a syllabus description",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "'passion ... ignited' is a cliche",
+      "verdict": "missed"
+    }
+  ]
+}

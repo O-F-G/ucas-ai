@@ -1,0 +1,35 @@
+# Private notes and documents. These stay on this machine.
+/_brief_*.md
+/_audit.py
+/_audit_*.txt
+/_existing_firms.py
+/_existing_firms.txt
+/_Personal Statement guide.txt
+/_PS Final x.txt
+
+# Editor and agent state
+.cursor/
+
+# Secrets. Examples are safe to commit.
+**/.env
+**/.env.*
+!**/.env.example
+**/.keys.local.txt
+**/.smoke.json
+**/*.pem
+xp-quest/BOT.md
+
+# Dependencies, builds, and local data
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/coverage/
+**/.vercel/
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/data/
+
+# OS noise
+.DS_Store
+Thumbs.db

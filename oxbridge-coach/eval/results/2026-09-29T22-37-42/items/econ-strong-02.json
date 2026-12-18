@@ -1,0 +1,82 @@
+{
+  "id": "econ-strong-02",
+  "subject": "economics",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.5,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.5,
+    "quotationUse": 10
+  },
+  "avg": 7.6,
+  "chars": {
+    "1": 723,
+    "2": 810,
+    "3": 418
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.66,
+    "reflectionDensity": 1.02
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Opening anecdote about the tutor is quickly turned into an economic question: should not flag storytelling",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the positional goods argument and the informal-market objection to Frank",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the survey IA's acknowledgement of sample bias",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the game-theory reasoning",
+      "verdict": "covered"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "cs-strong-01",
+  "subject": "computer_science",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.3,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.5,
+    "quotationUse": 9.9
+  },
+  "avg": 7.14,
+  "chars": {
+    "1": 738,
+    "2": 833,
+    "3": 467
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.15,
+    "reflectionDensity": 0.49
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the trie and log-probability debugging as genuine engagement and reflection",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the critique of perplexity as a metric",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not be penalised for lacking humanities-style argument",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Should not flag listing",
+      "verdict": "covered"
+    }
+  ]
+}

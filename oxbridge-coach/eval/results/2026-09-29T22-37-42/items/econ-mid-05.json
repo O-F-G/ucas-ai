@@ -1,0 +1,90 @@
+{
+  "id": "econ-mid-05",
+  "subject": "economics",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.7,
+    "quotationUse": 10
+  },
+  "avg": 7.14,
+  "chars": {
+    "1": 163,
+    "2": 1047,
+    "3": 524
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.58
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 163 characters; UCAS requires at least 350."
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Q1 is far below the 350-character minimum",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Rogoff-Yang comparison with a reasoned qualification (state-owned banks): praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Moral hazard link is good",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Uncle anecdote in Q1 is not developed",
+      "verdict": "missed"
+    }
+  ]
+}

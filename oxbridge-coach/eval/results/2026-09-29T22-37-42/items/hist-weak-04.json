@@ -1,0 +1,95 @@
+{
+  "id": "hist-weak-04",
+  "subject": "history",
+  "tier": "weak",
+  "goldFlaws": [
+    "generic",
+    "extracurricular_dump",
+    "no_critical_engagement"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 7.6,
+    "reflection": 4.6,
+    "quotationUse": 10
+  },
+  "avg": 6.84,
+  "chars": {
+    "1": 526,
+    "2": 526,
+    "3": 811
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "i find the subject fascinating",
+      "wide range of skills"
+    ],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.07
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "i find the subject fascinating",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Q3 is a CV-style list of extracurriculars with no link to history",
+      "verdict": "missed"
+    },
+    {
+      "point": "Generic motivation ('fascinating', 'lessons so we do not repeat mistakes')",
+      "verdict": "covered"
+    },
+    {
+      "point": "Civil War coursework conclusion is the textbook view; no historians or evidence weighed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Skills listed, not demonstrated",
+      "verdict": "missed"
+    }
+  ]
+}

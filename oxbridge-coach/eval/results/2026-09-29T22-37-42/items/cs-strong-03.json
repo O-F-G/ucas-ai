@@ -1,0 +1,80 @@
+{
+  "id": "cs-strong-03",
+  "subject": "computer_science",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.5,
+    "quotationUse": 9.6
+  },
+  "avg": 7.02,
+  "chars": {
+    "1": 791,
+    "2": 764,
+    "3": 373
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Attention Is All You Need"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.52
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the tokenisation experiment and the zero-initialisation debugging reflection",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise honesty about not yet understanding multi-head attention",
+      "verdict": "covered"
+    },
+    {
+      "point": "Opening anecdote is analysed; should not flag storytelling",
+      "verdict": "covered"
+    }
+  ]
+}

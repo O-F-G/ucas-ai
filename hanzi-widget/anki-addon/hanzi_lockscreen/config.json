@@ -1,0 +1,15 @@
+{
+    "search": "",
+    "include_new": false,
+    "new_weight": 0.5,
+    "max_hanzi_length": 6,
+    "pool_size": 300,
+    "hanzi_fields": ["Hanzi", "Simplified", "Chinese", "Expression", "Word", "Front", "汉字", "中文", "简体"],
+    "pinyin_fields": ["Pinyin", "Reading", "拼音"],
+    "meaning_fields": ["English", "Meaning", "Definition", "Translation", "Back", "英文", "英语"],
+    "github_token": "",
+    "gist_id": "",
+    "widget_url": "",
+    "progress_url": "",
+    "output_dir": ""
+}

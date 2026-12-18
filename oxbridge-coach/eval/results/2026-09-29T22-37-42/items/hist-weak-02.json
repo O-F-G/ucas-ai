@@ -1,0 +1,148 @@
+{
+  "id": "hist-weak-02",
+  "subject": "history",
+  "tier": "weak",
+  "goldFlaws": [
+    "storytelling",
+    "no_critical_engagement",
+    "generic"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 0,
+    "quotationUse": 10
+  },
+  "avg": 6.4,
+  "chars": {
+    "1": 819,
+    "2": 555,
+    "3": 407
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "When I was seven, my grandfather took me to the Great Wall at Badaling for the first time.",
+      "I remember holding his hand as we climbed the steep steps, and he told me stories about the soldiers who guarded the wall hundreds of years ago.",
+      "My grandfather bought me a small model of a watchtower from a shop at the bottom, and I still keep it on my desk today.",
+      "When I was nine we went to Xi'an and saw the Terracotta Warriors, which were even bigger than I had imagined.",
+      "When I was eleven we visited the Forbidden City, and I spent the whole day walking through the courtyards.",
+      "I also like studying Mao because my grandfather lived through that time and told me about it.",
+      "Last year my family went to London and I visited the Tower of London, where I saw the Crown Jewels and the place where Anne Boleyn was executed."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "When I was seven, my grandfather took me to the Great Wall at Badaling …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I remember holding his hand as we climbed the steep steps, and he told …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "草稿可用，有一些亮点，但部分内容仍在描述而非论证。下面列出的是导师可能会质疑的地方。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "行文大体朴实直接。"
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "When I was seven, my grandfather took me to the Great Wall at Badaling …",
+            "comment": "这是一个没有反思的故事。简短的起因可以写，但要说明你的理解因此发生了什么变化。",
+            "prompt": "现在回看这段经历，你有了哪些当时没有的想法？"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "I remember holding his hand as we climbed the steep steps, and he told …",
+            "comment": "这是一个没有反思的故事。简短的起因可以写，但要说明你的理解因此发生了什么变化。",
+            "prompt": "现在回看这段经历，你有了哪些当时没有的想法？"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Almost entirely childhood anecdote with no reflection or analysis",
+      "verdict": "covered"
+    },
+    {
+      "point": "No reading, sources or argument anywhere",
+      "verdict": "covered"
+    },
+    {
+      "point": "Grandfather's memories of the Mao era could become a real historical question if analysed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "'Good at remembering dates' misunderstands what university history rewards",
+      "verdict": "unmapped"
+    }
+  ]
+}

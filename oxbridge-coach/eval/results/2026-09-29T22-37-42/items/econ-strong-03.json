@@ -1,0 +1,78 @@
+{
+  "id": "econ-strong-03",
+  "subject": "economics",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.7,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.5,
+    "quotationUse": 10
+  },
+  "avg": 7.44,
+  "chars": {
+    "1": 773,
+    "2": 831,
+    "3": 352
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.31,
+    "reflectionDensity": 1.02
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the Piketty vs Rognlie weighing linked to lived observation",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the honest limitation in the housing essay (speculation vs rational expectations)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag career motive (bank work experience is analysed, not a career aim)",
+      "verdict": "covered"
+    }
+  ]
+}

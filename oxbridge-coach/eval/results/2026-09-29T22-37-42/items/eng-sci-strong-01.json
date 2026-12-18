@@ -1,0 +1,93 @@
+{
+  "id": "eng-sci-strong-01",
+  "subject": "engineering",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "storytelling",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.6,
+    "quotationUse": 10
+  },
+  "avg": 6.92,
+  "chars": {
+    "1": 654,
+    "2": 799,
+    "3": 491
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "I visited a base-isolated hospital in Chengdu built after the earthquake and spoke to an engineer about the rubber bearings under it."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.03
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "I visited a base-isolated hospital in Chengdu built after the earthquake and spoke to …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the shaking-table experiment with its self-correction (frequency sweep)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise reflection on base isolation changing the student's model",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag storytelling (earthquake context is analysed)",
+      "verdict": "missed"
+    },
+    {
+      "point": "Engineering critical engagement = testing designs, should be recognised",
+      "verdict": "unmapped"
+    }
+  ]
+}

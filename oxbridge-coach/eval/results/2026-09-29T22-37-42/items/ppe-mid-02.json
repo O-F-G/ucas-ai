@@ -1,0 +1,90 @@
+{
+  "id": "ppe-mid-02",
+  "subject": "ppe",
+  "tier": "mid",
+  "goldFlaws": [
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 3.5,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7,
+    "quotationUse": 10
+  },
+  "avg": 8.1,
+  "chars": {
+    "1": 712,
+    "2": 713,
+    "3": 331
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.68,
+    "reflectionDensity": 2.27
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"Reading Francis Fukuyama's The End of History, I learned his argument that liberal democracy …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 331 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Fukuyama discussion is a reasonable start but relies on 'events since 1989' rather than an argument",
+      "verdict": "covered"
+    },
+    {
+      "point": "Mill is agreed with uncritically; push for an objection",
+      "verdict": "covered"
+    },
+    {
+      "point": "Stimulus paper has a position: praise and push for evidence",
+      "verdict": "covered"
+    },
+    {
+      "point": "NGO experience could be linked to hukou/education inequality more explicitly",
+      "verdict": "missed"
+    }
+  ]
+}

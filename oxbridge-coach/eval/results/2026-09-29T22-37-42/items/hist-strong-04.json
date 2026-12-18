@@ -1,0 +1,103 @@
+{
+  "id": "hist-strong-04",
+  "subject": "history",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "listing",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 5.8,
+    "depthOverBreadth": 8,
+    "plainLanguage": 9.4,
+    "reflection": 5.2,
+    "quotationUse": 9.8
+  },
+  "avg": 7.64,
+  "chars": {
+    "1": 835,
+    "2": 842,
+    "3": 527
+  },
+  "analysis": {
+    "florid": [
+      "whilst"
+    ],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "England, Arise",
+      "The Stripping of the Altars",
+      "The Reformation"
+    ],
+    "longQuotes": [],
+    "listingSentences": [
+      "I read ‘The Stripping of the Altars’ and ‘The Reformation’ side by side over the summer."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 2.08,
+    "reflectionDensity": 1.36
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I read ‘The Stripping of the Altars’ and ‘The Reformation’ side by side over …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the qualification of Barker (chroniclers' reported speech) and the Duffy/MacCulloch weighing",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise translation insight about 'bandit' as work with primary sources",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should NOT flag 'whilst' as florid (normal British usage)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should NOT flag the sentence naming two books read side by side as listing, because the next sentence weighs them",
+      "verdict": "missed"
+    },
+    {
+      "point": "Minor: badminton sentence is not linked to subject",
+      "verdict": "missed"
+    }
+  ]
+}

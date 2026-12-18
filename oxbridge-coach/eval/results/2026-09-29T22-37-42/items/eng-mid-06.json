@@ -1,0 +1,84 @@
+{
+  "id": "eng-mid-06",
+  "subject": "english",
+  "tier": "mid",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.1,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.8,
+    "quotationUse": 9.1
+  },
+  "avg": 7.6,
+  "chars": {
+    "1": 683,
+    "2": 763,
+    "3": 390
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "The Villain in Wuthering Heights"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.49,
+    "reflectionDensity": 1.63
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Nelly Dean argument with a qualification of Hafley: praise",
+      "verdict": "covered"
+    },
+    {
+      "point": "Opening childhood reading is fine as it moves quickly to analysis",
+      "verdict": "missed"
+    },
+    {
+      "point": "Piano/choir sentence has no link to English (minor)",
+      "verdict": "missed"
+    },
+    {
+      "point": "Could push on why Christie's trick matters beyond shock",
+      "verdict": "unmapped"
+    }
+  ]
+}

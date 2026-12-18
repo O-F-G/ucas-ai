@@ -1,0 +1,117 @@
+{
+  "id": "hist-mid-05",
+  "subject": "history",
+  "tier": "mid",
+  "goldFlaws": [
+    "name_dropping",
+    "overclaiming_reading"
+  ],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "name_dropping",
+    "overclaiming_reading"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.7,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7.5,
+    "quotationUse": 10
+  },
+  "avg": 8.04,
+  "chars": {
+    "1": 887,
+    "2": 691,
+    "3": 422
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.3,
+    "reflectionDensity": 2.5
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"Propaganda posters from the Mao era first made me think of images as historical …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "这是一份不错的草稿：对少数作品有批判性思考，也基本避开了常见问题。接下来专注于表达的精准。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "你能从经历中得出结论，例如 “Propaganda posters from the Mao era first made me think of images as historical …”。",
+          "行文大体朴实直接。"
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Foucault/Gramsci/Anderson are name-checked with slogan-level summaries ('power is everywhere'); show one idea applied properly or cut",
+      "verdict": "missed"
+    },
+    {
+      "point": "The Lei Feng coursework is genuinely strong and should be the centre",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Good reflection on survival bias in the poster collection (Q3): praise it",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Landsberger point is supported with the 1959 example: praise",
+      "verdict": "unmapped"
+    }
+  ]
+}

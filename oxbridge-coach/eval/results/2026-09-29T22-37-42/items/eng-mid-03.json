@@ -1,0 +1,96 @@
+{
+  "id": "eng-mid-03",
+  "subject": "english",
+  "tier": "mid",
+  "goldFlaws": [
+    "listing",
+    "generic",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "listing",
+    "generic"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.6,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7,
+    "quotationUse": 10
+  },
+  "avg": 8.12,
+  "chars": {
+    "1": 720,
+    "2": 755,
+    "3": 284
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.74,
+    "reflectionDensity": 2.27
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"Reading Nineteen Eighty-Four when I was fourteen had a profound impact on me, as …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 284 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "List of six dystopian novels with one generic sentence about them",
+      "verdict": "missed"
+    },
+    {
+      "point": "EE argument on the Newspeak appendix is genuinely good: praise the tense evidence",
+      "verdict": "missed"
+    },
+    {
+      "point": "Sapir-Whorf reflection is promising: develop how it changes the reading of Orwell",
+      "verdict": "covered"
+    },
+    {
+      "point": "Generic opening ('Literature allows us to see the world through other people's eyes')",
+      "verdict": "missed"
+    }
+  ]
+}

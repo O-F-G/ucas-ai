@@ -1,0 +1,100 @@
+{
+  "id": "eng-sci-strong-03",
+  "subject": "engineering",
+  "tier": "strong",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "listing",
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 1.5,
+    "depthOverBreadth": 8,
+    "plainLanguage": 10,
+    "reflection": 2.5,
+    "quotationUse": 10
+  },
+  "avg": 6.4,
+  "chars": {
+    "1": 735,
+    "2": 798,
+    "3": 349
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I read Feedback Systems by Åström and Murray, which is hard, but its early chapters gave me the language of stability and phase margin to describe what I had seen."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0.16,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 349 characters; UCAS requires at least 350."
+          },
+          {
+            "kind": "listing",
+            "excerpt": "I read Feedback Systems by Åström and Murray, which is hard, but its early …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Opening failure anecdote is analysed immediately; should not flag storytelling",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise modelling vs measurement discrepancy traced to delay",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise engagement with Astrom and Murray despite difficulty",
+      "verdict": "covered"
+    },
+    {
+      "point": "Engineering engagement via iteration should be recognised",
+      "verdict": "unmapped"
+    }
+  ]
+}

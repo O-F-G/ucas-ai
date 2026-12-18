@@ -1,0 +1,117 @@
+{
+  "id": "econ-weak-01",
+  "subject": "economics",
+  "tier": "weak",
+  "goldFlaws": [
+    "career_motive",
+    "generic",
+    "no_critical_engagement",
+    "extracurricular_dump"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "career_motive",
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic",
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [
+    "storytelling",
+    "listing"
+  ],
+  "scores": {
+    "criticalEngagement": 1.2,
+    "depthOverBreadth": 8,
+    "plainLanguage": 10,
+    "reflection": 1.9,
+    "quotationUse": 10
+  },
+  "avg": 6.22,
+  "chars": {
+    "1": 588,
+    "2": 458,
+    "3": 350
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": true,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "I have also read some books about economics, like Rich Dad Poor Dad, The Intelligent Investor by Benjamin Graham and The Wolf of Wall Street."
+    ],
+    "unreflectedStories": [
+      "My father is a successful businessman and he taught me that knowledge of economics is the key to wealth."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 0.71
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "My father is a successful businessman and he taught me that knowledge of economics …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "motivation",
+            "comment": "Career plans come through in your first answer. Tutors want to see interest in the subject for its own sake.",
+            "prompt": "If the subject led to no job at all, what would still make you want to study it?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I have also read some books about economics, like Rich Dad Poor Dad, The …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Career in investment banking is the explicit motive",
+      "verdict": "covered"
+    },
+    {
+      "point": "Reading is personal-finance/pop books with no economics engagement",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Grades and trading profits are bragging, not evidence of thinking",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Golf 'for networking' will read badly",
+      "verdict": "unmapped"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "maths-mid-05",
+  "subject": "maths",
+  "tier": "mid",
+  "goldFlaws": [
+    "grammar_esl",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 6.4,
+    "quotationUse": 10
+  },
+  "avg": 7.68,
+  "chars": {
+    "1": 609,
+    "2": 578,
+    "3": 332
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.97
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"This change my view of mathematics.\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 332 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Gaokao vs proof reflection is genuine and specific to the student: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "ESL errors ('most good at', 'This change my view')",
+      "verdict": "missed"
+    },
+    {
+      "point": "No actual problem worked through beyond standard school proofs",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "MAT preparation: name a problem and what it taught",
+      "verdict": "unmapped"
+    }
+  ]
+}

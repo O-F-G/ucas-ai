@@ -1,0 +1,90 @@
+{
+  "id": "phys-mid-02",
+  "subject": "physics",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.5,
+    "quotationUse": 10
+  },
+  "avg": 6.98,
+  "chars": {
+    "1": 628,
+    "2": 704,
+    "3": 281
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.19,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 281 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Polariser double-slit EE is genuine: praise and ask the student to explain distinguishability in their own terms",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "EPR/Bell summary is textbook-level; the statement could show where the student's understanding broke down",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Kumar and Susskind named without comment",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Cello sentence unlinked",
+      "verdict": "unmapped"
+    }
+  ]
+}

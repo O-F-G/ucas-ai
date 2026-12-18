@@ -1,0 +1,105 @@
+{
+  "id": "phys-weak-04",
+  "subject": "physics",
+  "tier": "weak",
+  "goldFlaws": [
+    "long_quotation",
+    "no_critical_engagement",
+    "generic"
+  ],
+  "surfacedFlaws": [
+    "long_quotation",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.3,
+    "quotationUse": 0
+  },
+  "avg": 5.46,
+  "chars": {
+    "1": 444,
+    "2": 626,
+    "3": 359
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [
+      49,
+      43,
+      35
+    ],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.4
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "quotation",
+            "excerpt": "The most beautiful thing we can experience is the mysterious. …",
+            "comment": "A 49-word quotation. Every character of someone else's words is one fewer for your own ideas.",
+            "prompt": "What is your own point about this idea? Could a short reference to the author carry it instead?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "quotation",
+            "excerpt": "I think I can safely say that nobody understands quantum …",
+            "comment": "A 43-word quotation. Every character of someone else's words is one fewer for your own ideas.",
+            "prompt": "What is your own point about this idea? Could a short reference to the author carry it instead?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "Replace long quotations with your own summary of the idea and your response to it.",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Three long quotations take up a large share of the statement",
+      "verdict": "covered"
+    },
+    {
+      "point": "Each quotation is followed by agreement, not the student's own thinking",
+      "verdict": "missed"
+    },
+    {
+      "point": "Free-fall experiment is the only real physics and it is not discussed",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Answers are short",
+      "verdict": "unmapped"
+    }
+  ]
+}

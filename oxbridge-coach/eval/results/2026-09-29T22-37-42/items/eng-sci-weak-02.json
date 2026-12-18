@@ -1,0 +1,114 @@
+{
+  "id": "eng-sci-weak-02",
+  "subject": "engineering",
+  "tier": "weak",
+  "goldFlaws": [
+    "grammar_esl",
+    "career_motive",
+    "generic",
+    "storytelling",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "storytelling",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl",
+    "career_motive",
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 0,
+    "quotationUse": 10
+  },
+  "avg": 6.4,
+  "chars": {
+    "1": 521,
+    "2": 433,
+    "3": 286
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [
+      "When I was young, I like to take apart my toys to see what is inside.",
+      "My father is a engineer in a car factory, and he always tell me that engineering is a very useful subject and have good job opportunity."
+    ],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "storytelling",
+            "excerpt": "When I was young, I like to take apart my toys to see what …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          },
+          {
+            "kind": "storytelling",
+            "excerpt": "My father is a engineer in a car factory, and he always tell me …",
+            "comment": "An anecdote with no reflection. A brief spark is fine, but only if you show how your understanding changed.",
+            "prompt": "What do you think about this experience now that you didn't then?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 286 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Pervasive ESL errors ('a engineer', 'he always tell me', 'our country need', 'the forces, the energy')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Motivation is job opportunities and national manufacturing",
+      "verdict": "missed"
+    },
+    {
+      "point": "Paper bridge: why did it work? what failed?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Robot programming role not explained",
+      "verdict": "unmapped"
+    }
+  ]
+}

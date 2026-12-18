@@ -1,0 +1,82 @@
+{
+  "id": "ppe-strong-05",
+  "subject": "ppe",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.6,
+    "quotationUse": 10
+  },
+  "avg": 7.6,
+  "chars": {
+    "1": 687,
+    "2": 827,
+    "3": 417
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.62,
+    "reflectionDensity": 1.03
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Family anecdote is used to frame a real problem and reflected on",
+      "verdict": "missed"
+    },
+    {
+      "point": "Praise the Card and Krueger / Vietnam elasticity point",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the Sen vs Nussbaum comparison",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag storytelling",
+      "verdict": "covered"
+    }
+  ]
+}

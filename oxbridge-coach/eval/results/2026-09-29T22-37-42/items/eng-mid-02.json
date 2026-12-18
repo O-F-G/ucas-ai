@@ -1,0 +1,97 @@
+{
+  "id": "eng-mid-02",
+  "subject": "english",
+  "tier": "mid",
+  "goldFlaws": [
+    "grammar_esl",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.7,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.5,
+    "quotationUse": 9.6
+  },
+  "avg": 6.96,
+  "chars": {
+    "1": 716,
+    "2": 715,
+    "3": 347
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Ode to a Nightingale",
+      "Quiet Night Thought",
+      "To Autumn"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.34,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 347 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Vendler engagement is a start; 'too technical for normal readers' is not a literary criticism, push for a real disagreement",
+      "verdict": "missed"
+    },
+    {
+      "point": "Keats/Li Bai comparison is a nice spark but undeveloped",
+      "verdict": "covered"
+    },
+    {
+      "point": "Translation workshop: what did the student learn about what English cannot do?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "ESL slips ('from very young age', 'reminds me Li Bai's poem')",
+      "verdict": "missed"
+    }
+  ]
+}

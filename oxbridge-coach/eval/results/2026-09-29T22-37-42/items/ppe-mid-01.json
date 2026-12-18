@@ -1,0 +1,107 @@
+{
+  "id": "ppe-mid-01",
+  "subject": "ppe",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic",
+    "career_motive",
+    "no_critical_engagement",
+    "extracurricular_dump"
+  ],
+  "surfacedFlaws": [
+    "generic",
+    "career_motive",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "extracurricular_dump"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 3.9,
+    "depthOverBreadth": 10,
+    "plainLanguage": 8.8,
+    "reflection": 4.7,
+    "quotationUse": 10
+  },
+  "avg": 7.48,
+  "chars": {
+    "1": 745,
+    "2": 742,
+    "3": 368
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [
+      "in today's world"
+    ],
+    "career": true,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.86,
+    "reflectionDensity": 1.08
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "generic",
+            "excerpt": "in today's world",
+            "comment": "This is a sentence any applicant could write. It tells the tutor nothing about you or your thinking.",
+            "prompt": "What specific question, period, problem or text actually drew you in?"
+          },
+          {
+            "kind": "motivation",
+            "comment": "Career plans come through in your first answer. Tutors want to see interest in the subject for its own sake.",
+            "prompt": "If the subject led to no job at all, what would still make you want to study it?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Generic motivation ('how the world is governed', 'perfect course for me')",
+      "verdict": "covered"
+    },
+    {
+      "point": "Career aim (UN/World Bank) stated in Q1",
+      "verdict": "covered"
+    },
+    {
+      "point": "Sandel is summarised, not argued with; which theory does the student find weakest and why?",
+      "verdict": "covered"
+    },
+    {
+      "point": "Supreme Court essay has a position: develop with evidence",
+      "verdict": "covered"
+    },
+    {
+      "point": "Consulting internship and beach clean not linked to PPE",
+      "verdict": "missed"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "hist-strong-05",
+  "subject": "history",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 5.5,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 5.5,
+    "quotationUse": 8.9
+  },
+  "avg": 7.98,
+  "chars": {
+    "1": 824,
+    "2": 730,
+    "3": 446
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 1.6,
+    "reflectionDensity": 1.5
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise disagreement with Tsang backed by newspaper evidence",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise changing mind from Chen Jian to Shen Zhihua with a reason (timing)",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q3 could say more but it is linked back to the subject",
+      "verdict": "missed"
+    },
+    {
+      "point": "Should not flag anything major",
+      "verdict": "covered"
+    }
+  ]
+}

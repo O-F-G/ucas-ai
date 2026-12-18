@@ -1,0 +1,82 @@
+{
+  "id": "eng-sci-strong-02",
+  "subject": "engineering",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.9,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.6,
+    "quotationUse": 10
+  },
+  "avg": 7.5,
+  "chars": {
+    "1": 697,
+    "2": 770,
+    "3": 408
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.85,
+    "reflectionDensity": 0.53
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the teardown analysis of the design trade-off",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise FEA prediction confirmed by physical test",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the qualified view of Petroski",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag anything major",
+      "verdict": "covered"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "ppe-mid-04",
+  "subject": "ppe",
+  "tier": "mid",
+  "goldFlaws": [
+    "grammar_esl",
+    "no_critical_engagement",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "grammar_esl"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 6.1,
+    "quotationUse": 10
+  },
+  "avg": 7.62,
+  "chars": {
+    "1": 661,
+    "2": 750,
+    "3": 269
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.78
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"I was born in a small city in Henan, and when I moved to …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 269 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "这是一份不错的草稿：对少数作品有批判性思考，也基本避开了常见问题。接下来专注于表达的精准。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "你能从经历中得出结论，例如 “I was born in a small city in Henan, and when I moved to …”。",
+          "行文大体朴实直接。"
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "这一题只有 269 个字符，UCAS 要求至少 350 个。"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "每写完一段经历，问问自己：它改变了我对这个学科的什么看法？",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Good question (Shenzhen growth) but no reading engaged with; name one author and argue with them",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "EE geography vs policy uncertainty is promising: push to take a position with evidence",
+      "verdict": "covered"
+    },
+    {
+      "point": "ESL slip ('I discuss about', tense shift)",
+      "verdict": "missed"
+    },
+    {
+      "point": "Q3 activities not linked back to PPE",
+      "verdict": "missed"
+    }
+  ]
+}

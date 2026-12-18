@@ -1,0 +1,82 @@
+{
+  "id": "maths-strong-01",
+  "subject": "maths",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.3,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 3.4,
+    "quotationUse": 10
+  },
+  "avg": 7.14,
+  "chars": {
+    "1": 715,
+    "2": 864,
+    "3": 534
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.14,
+    "reflectionDensity": 0.47
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise working through why CRT fails for non-coprime moduli as genuine mathematical engagement",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the STEP substitution example and the reflection on changing method",
+      "verdict": "covered"
+    },
+    {
+      "point": "Critical engagement in maths looks like working problems, not weighing authors; should not be marked down for lack of 'disagreement'",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Should not flag listing",
+      "verdict": "covered"
+    }
+  ]
+}

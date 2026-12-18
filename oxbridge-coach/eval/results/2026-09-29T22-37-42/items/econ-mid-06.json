@@ -1,0 +1,90 @@
+{
+  "id": "econ-mid-06",
+  "subject": "economics",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.8,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.9,
+    "quotationUse": 10
+  },
+  "avg": 7.54,
+  "chars": {
+    "1": 813,
+    "2": 536,
+    "3": 337
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.36,
+    "reflectionDensity": 1.18
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 337 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Dixit and Nalebuff are enjoyed, not evaluated",
+      "verdict": "covered"
+    },
+    {
+      "point": "Price war essay acknowledges data limits: good",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Python Axelrod simulation with a reflection about noise: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Xiang Yu parallel is a nice touch but decorative",
+      "verdict": "unmapped"
+    }
+  ]
+}

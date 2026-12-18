@@ -1,0 +1,87 @@
+{
+  "id": "maths-mid-03",
+  "subject": "maths",
+  "tier": "mid",
+  "goldFlaws": [
+    "generic"
+  ],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7.6,
+    "quotationUse": 10
+  },
+  "avg": 8,
+  "chars": {
+    "1": 598,
+    "2": 593,
+    "3": 373
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.19,
+    "reflectionDensity": 2.55
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"When I learned about the Fibonacci sequence and the golden ratio, I was amazed …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Generic 'language of the universe' opening and golden-ratio claims (Parthenon claim is dubious)",
+      "verdict": "missed"
+    },
+    {
+      "point": "Euler identity via rotation is a genuine understanding: develop that",
+      "verdict": "covered"
+    },
+    {
+      "point": "Hardy disagreement is a start (cryptography) but well-worn",
+      "verdict": "missed"
+    },
+    {
+      "point": "STEM club bridge not linked to mathematics",
+      "verdict": "missed"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "cs-weak-03",
+  "subject": "computer_science",
+  "tier": "weak",
+  "goldFlaws": [
+    "long_quotation",
+    "no_critical_engagement",
+    "generic",
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "long_quotation",
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 2.5,
+    "quotationUse": 0
+  },
+  "avg": 4.9,
+  "chars": {
+    "1": 696,
+    "2": 530,
+    "3": 244
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "Talk is cheap. Show me the code.",
+      "Can machines think?"
+    ],
+    "longQuotes": [
+      17,
+      12,
+      23,
+      16,
+      25
+    ],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 0
+  },
+  "feedbackEn": {
+    "summary": "This draft mostly tells the tutor what you've read or done rather than what you think. Focus on fewer works and your own judgements about them.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "quotation",
+            "excerpt": "Everybody in this country should learn to program a computer, …",
+            "comment": "A 17-word quotation. Every character of someone else's words is one fewer for your own ideas.",
+            "prompt": "What is your own point about this idea? Could a short reference to the author carry it instead?"
+          },
+          {
+            "kind": "quotation",
+            "excerpt": "Computer science is no more about computers than astronomy is …",
+            "comment": "A 12-word quotation. Every character of someone else's words is one fewer for your own ideas.",
+            "prompt": "What is your own point about this idea? Could a short reference to the author carry it instead?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 244 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "Replace long quotations with your own summary of the idea and your response to it.",
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "feedbackZh": {
+    "summary": "这份草稿主要在告诉导师你读过、做过什么，而不是你怎么想。请聚焦更少的作品，写出你自己的判断。",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "行文大体朴实直接。"
+        ],
+        "issues": [
+          {
+            "kind": "quotation",
+            "excerpt": "Everybody in this country should learn to program a computer, …",
+            "comment": "这里引用了 17 个词。别人的话每多一个字符，你自己的观点就少一个字符的空间。",
+            "prompt": "你对这个观点有什么自己的看法？能否只简短提及作者来表达？"
+          },
+          {
+            "kind": "quotation",
+            "excerpt": "Computer science is no more about computers than astronomy is …",
+            "comment": "这里引用了 12 个词。别人的话每多一个字符，你自己的观点就少一个字符的空间。",
+            "prompt": "你对这个观点有什么自己的看法？能否只简短提及作者来表达？"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "这一题只有 244 个字符，UCAS 要求至少 350 个。"
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "把长引用换成你对观点的概括和回应。",
+      "每提到一本书或一个项目，补一句你觉得哪里不够有说服力或有局限，以及原因。",
+      "确认文书中的每个观点你都能在面试中为之辩护。"
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Statement is a chain of famous quotations with one-line agreement",
+      "verdict": "missed"
+    },
+    {
+      "point": "No project is described in enough detail to show understanding",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Turing quotation raises a real question but it is not pursued",
+      "verdict": "covered"
+    },
+    {
+      "point": "Q2/Q3 thin",
+      "verdict": "unmapped"
+    }
+  ]
+}

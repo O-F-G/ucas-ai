@@ -1,0 +1,85 @@
+{
+  "id": "maths-strong-02",
+  "subject": "maths",
+  "tier": "strong",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 3.4,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 7.5,
+    "quotationUse": 10
+  },
+  "avg": 8.18,
+  "chars": {
+    "1": 799,
+    "2": 806,
+    "3": 401
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [
+      "The Bitter Lesson"
+    ],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.65,
+    "reflectionDensity": 2.49
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"That led me to probability and search: Monte Carlo tree search estimates the value …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Praise the bandit IA self-correction (tuning on test runs) as reflection on method",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise honesty about what is not yet understood in the UCB1 proof",
+      "verdict": "covered"
+    },
+    {
+      "point": "Praise the disagreement with Sutton",
+      "verdict": "covered"
+    },
+    {
+      "point": "Should not flag storytelling for the AlphaGo opening, which is analysed",
+      "verdict": "covered"
+    }
+  ]
+}

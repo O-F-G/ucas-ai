@@ -1,0 +1,91 @@
+{
+  "id": "cs-mid-02",
+  "subject": "computer_science",
+  "tier": "mid",
+  "goldFlaws": [
+    "under_min"
+  ],
+  "surfacedFlaws": [
+    "under_min",
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 6.3,
+    "quotationUse": 10
+  },
+  "avg": 7.66,
+  "chars": {
+    "1": 710,
+    "2": 538,
+    "3": 325
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0,
+    "reflectionDensity": 1.9
+  },
+  "feedbackEn": {
+    "summary": "A strong draft: it engages critically with a small number of works and mostly avoids the common traps. Focus on precision.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "You draw conclusions from your experiences, e.g. \"Then I learned about backtracking, where the program stops exploring a path as soon …\".",
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "length",
+            "comment": "This answer is 325 characters; UCAS requires at least 350."
+          }
+        ]
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Sudoku backtracking story leads to NP-completeness curiosity: good, but develop what the student then read",
+      "verdict": "covered"
+    },
+    {
+      "point": "Restaurant app: what design choice failed and why?",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Codeforces: name a problem that changed the student's thinking",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Largely descriptive but honest",
+      "verdict": "unmapped"
+    }
+  ]
+}

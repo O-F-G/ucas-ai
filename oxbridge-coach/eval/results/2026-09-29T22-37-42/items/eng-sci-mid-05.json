@@ -1,0 +1,82 @@
+{
+  "id": "eng-sci-mid-05",
+  "subject": "engineering",
+  "tier": "mid",
+  "goldFlaws": [],
+  "surfacedFlaws": [
+    "no_critical_engagement"
+  ],
+  "missed": [],
+  "falseAlarms": [
+    "no_critical_engagement"
+  ],
+  "scores": {
+    "criticalEngagement": 2.6,
+    "depthOverBreadth": 10,
+    "plainLanguage": 10,
+    "reflection": 4.8,
+    "quotationUse": 10
+  },
+  "avg": 7.48,
+  "chars": {
+    "1": 1128,
+    "2": 1519,
+    "3": 890
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [],
+    "unreflectedStories": [],
+    "criticalDensity": 0.25,
+    "reflectionDensity": 1.13
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": []
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": []
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "After each experience, ask yourself: what did this change in how I think about the subject?",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "Over the 4,000-character limit; needs cutting",
+      "verdict": "missed"
+    },
+    {
+      "point": "Tacoma flutter vs resonance critique is genuine critical engagement: praise",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Asymmetric resonance curve and planned test: good reflection",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Q3 table tennis/piano could be cut to save characters",
+      "verdict": "missed"
+    }
+  ]
+}

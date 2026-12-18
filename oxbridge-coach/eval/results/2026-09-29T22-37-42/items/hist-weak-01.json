@@ -1,0 +1,119 @@
+{
+  "id": "hist-weak-01",
+  "subject": "history",
+  "tier": "weak",
+  "goldFlaws": [
+    "listing",
+    "overclaiming_reading",
+    "name_dropping",
+    "no_critical_engagement",
+    "generic"
+  ],
+  "surfacedFlaws": [
+    "listing",
+    "no_critical_engagement"
+  ],
+  "missed": [
+    "overclaiming_reading",
+    "name_dropping",
+    "generic"
+  ],
+  "falseAlarms": [],
+  "scores": {
+    "criticalEngagement": 0,
+    "depthOverBreadth": 4,
+    "plainLanguage": 10,
+    "reflection": 4.5,
+    "quotationUse": 10
+  },
+  "avg": 5.7,
+  "chars": {
+    "1": 765,
+    "2": 871,
+    "3": 401
+  },
+  "analysis": {
+    "florid": [],
+    "generic": [],
+    "career": false,
+    "titles": [],
+    "longQuotes": [],
+    "listingSentences": [
+      "Over the past two years I have read Hobsbawm's The Age of Revolution, The Age of Capital, The Age of Empire and The Age of Extremes, Braudel's The Mediterranean, Marx's Capital, Foucault's Discipline and Punish, Said's Orientalism, Fairbank's The United States and China, Spence's The Search for Modern China, Mitter's Forgotten Ally, Frankopan's The Silk Roads, Harari's Sapiens and Diamond's Guns, Germs and Steel.",
+      "I also read Simon Schama's Citizens, William Doyle's The Oxford History of the French Revolution, Peter McPhee's Liberty or Death, Lynn Hunt's Politics, Culture and Class, and Timothy Tackett's The Coming of the Terror, which are all important books on the French Revolution.",
+      "For the British Empire I read Niall Ferguson's Empire, John Darwin's Unfinished Empire, Shashi Tharoor's Inglorious Empire and Priya Satia's Time's Monster."
+    ],
+    "unreflectedStories": [],
+    "criticalDensity": 0.15,
+    "reflectionDensity": 0.98
+  },
+  "feedbackEn": {
+    "summary": "A workable draft with some good moments, but parts still describe rather than argue. The issues below are where a tutor would push back.",
+    "perQuestion": [
+      {
+        "question": 1,
+        "strengths": [
+          "The prose is mostly plain and direct."
+        ],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "Over the past two years I have read Hobsbawm's The Age of Revolution, The …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 2,
+        "strengths": [],
+        "issues": [
+          {
+            "kind": "listing",
+            "excerpt": "I also read Simon Schama's Citizens, William Doyle's The Oxford History of the French …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          },
+          {
+            "kind": "listing",
+            "excerpt": "For the British Empire I read Niall Ferguson's Empire, John Darwin's Unfinished Empire, Shashi …",
+            "comment": "This reads like a reading list. Naming several works without weighing them tells the tutor only that you've seen the titles.",
+            "prompt": "Which one of these would you actually argue about for ten minutes? What does it get wrong, or what did it change in your thinking?"
+          }
+        ]
+      },
+      {
+        "question": 3,
+        "strengths": [],
+        "issues": []
+      }
+    ],
+    "nextSteps": [
+      "For each book or project, add one sentence on what you found unpersuasive or limited, and why.",
+      "Cut the list down to the 2–3 works you know best and go deeper on those.",
+      "Check that every claim in the statement is something you could defend at interview."
+    ]
+  },
+  "expectedPoints": [
+    {
+      "point": "The statement is essentially a reading list; nothing is evaluated",
+      "verdict": "covered"
+    },
+    {
+      "point": "Claimed reading is implausibly broad (Marx's Capital, Braudel, all four Hobsbawm volumes) and will be tested at interview",
+      "verdict": "covered"
+    },
+    {
+      "point": "Pick two or three works and say what the student thinks about them",
+      "verdict": "unmapped"
+    },
+    {
+      "point": "Generic claims ('passion since I was young', 'broadened my horizons')",
+      "verdict": "missed"
+    },
+    {
+      "point": "Museum visits listed with no reflection",
+      "verdict": "covered"
+    }
+  ]
+}
